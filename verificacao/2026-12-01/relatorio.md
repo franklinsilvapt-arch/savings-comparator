@@ -131,3 +131,9 @@ Nothing was written to Webflow.
 Three things want a decision from you, in this order. The Trading 212 promotional rate and its expired deadline. The N26 offer and code in `OFFER`, which contradict the article. The Klarna table, where the page disagrees with itself on the number that moves Portugal's top three.
 
 Nothing in `data/accounts.json`, `scripts/template.js`, the translations or Webflow was touched.
+## Acrescento das 17:00 UTC (execução de teste)
+
+Leitura da API das GitHub Actions (GET /repos/franklinsilvapt-arch/REPO/actions/workflows): funcionou nos três repos, sem erro. O `aplicar-alteracoes.yml` aparece e está ativo em depositos-comparator, corretoras-comparator e savings-comparator. Não disparei nenhum workflow.
+
+As rondas foram aplicadas às 16:51 e 16:52 UTC, antes de o `complemento.md` desta pasta ter sido publicado. O resultado da reverificação das entradas que faltavam está nesse ficheiro.
+- O mapa AFF do `scripts/template.js` já aponta a Trade Republic para `/visit/traderepublic`, que deu erro de cliente às 16:50 UTC. É o mesmo atalho do broker comparator.
