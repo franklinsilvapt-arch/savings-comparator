@@ -95,7 +95,7 @@ const LOGO = {
 "klarna-fixed":"https://cdn.prod.website-files.com/67b3586be7527f75ff1f014c/6abaa0c27cca13164b1a8ac6_logo-klarna.png"};
 
 const AFF = {
-"trade-republic":"https://www.eupersonalfinance.eu/visit/trade-republic",
+"trade-republic":"https://www.eupersonalfinance.eu/visit/traderepublic",
 "trading212-eu":"https://www.eupersonalfinance.eu/visit/trading212",
 "trading212-cy":"https://www.eupersonalfinance.eu/visit/trading212",
 "scalable-instant":"https://partner.scalable-capital.de/go.cgi?pid=312&wmid=349&cpid=7&prid=32&subid=&target=Broker-Online",
@@ -110,7 +110,7 @@ const OFFER = {
 "trading212-eu":{t:"Free fractional share worth up to €100",c:"IITW",a:"/articles/trading-212-promo-code"},
 "trading212-cy":{t:"Free fractional share worth up to €100",c:"IITW",a:"/articles/trading-212-promo-code"},
 "revolut-savings":{t:"€10 to €30 in welcome rewards",a:"/articles/revolut-welcome-promo-bonus"},
-"n26-savings":{t:"Up to €35 welcome bonus",c:"nunodanm36988c",a:"/articles/n26-promo-code"},
+"n26-savings":{t:"Up to €35 welcome bonus",c:"pedrohea74771c",a:"/articles/n26-promo-code"},
 "lightyear-vaults":{t:"Free fractional share worth up to €100",c:"INVESTINGINTHEWEB",a:"/articles/lightyear-promo-code"}};
 
 const STR = {

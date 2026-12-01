@@ -1,6 +1,6 @@
 {
   "meta": {
-    "verified": "2026-11-16",
+    "verified": "2026-12-01",
     "source_article": "https://www.eupersonalfinance.eu/articles/best-savings-accounts-europe",
     "note": "Source of truth. Every rate confirmed on the provider's own site on the date in `verified`. Third-party comparison sites are used to find candidates only, never as the source of a rate.",
     "cadence": "fortnightly: 1st and 16th",
@@ -214,8 +214,8 @@
       "kind": "broker",
       "product": "Interest on cash (Trading 212 EU GmbH)",
       "type": "instant",
-      "rate": 4.2,
-      "rate_note": "4.20% promotional for accounts opened by 30 Nov 2026, for 4 months, on balances up to €100,000. Standard rate 2.50%",
+      "rate": 2.8,
+      "rate_note": "2.80% on euros, on balances up to €100,000. Paid daily, no minimum. Variable",
       "min": 0,
       "max": 100000,
       "protection": "dgs",
@@ -244,7 +244,7 @@
       "notes": [
         "Only for clients of Trading 212 EU GmbH, which is supervised by BaFin. Clients of the Cypriot entity get a different, weaker protection: see the separate entry.",
         "If you switch interest on, part of your cash goes into qualifying money market funds, which are not covered by the deposit guarantee.",
-        "Promotional terms confirmed on 2026-11-03 in Trading 212's own Invest Promo Rate Terms: campaign period until 30 November 2026, ECB deposit facility rate plus 1.70 percentage points, for four months, on a maximum balance of €100,000. With the ECB at 2.50% that is 4.20%. The standard EUR rate is 2.50%."
+        "The 4.20% promotional rate ran until 30 November 2026 and has ended. On 1 December 2026 Trading 212's own interest page showed 2.80% on euros, on balances up to €100,000, with no promotional rate advertised. The page refuses automated reading, so the figure was read on screen."
       ]
     },
     {
@@ -330,6 +330,7 @@
       "type": "fixed",
       "rate": 3.25,
       "terms": {
+        "6": 2.75,
         "12": 3.0,
         "24": 3.25
       },
@@ -526,9 +527,9 @@
           "source_url": "https://www.revolut.com/en-NL/instant-access-savings/"
         },
         "PL": {
-          "rate": 2.25,
-          "rate_note": "Up to 2.25% on euros and up to 3.25% on złoty (PLN), depending on your plan. Variable",
-          "source_url": "https://www.revolut.com/pl-PL/savings/"
+          "rate": 2.7,
+          "rate_note": "Up to 2.70% on euros and up to 5% on złoty (PLN), both on the Ultra plan. Revolut's Polish site also shows a headline of up to 3,25% without naming a currency. Checked on 1 December 2026. Variable",
+          "source_url": "https://www.revolut.com/en-PL/"
         }
       }
     },
@@ -575,8 +576,8 @@
       "kind": "broker",
       "product": "Savings Vaults",
       "type": "mmf",
-      "rate": 2.48,
-      "rate_note": "APY, tracks the ECB overnight rate, as of 16 November 2026. Variable",
+      "rate": 2.53,
+      "rate_note": "APY, tracks the ECB overnight rate, as of 1 December 2026. Variable",
       "min": 1,
       "max": null,
       "protection": "investor",
@@ -622,8 +623,8 @@
       "kind": "bank",
       "product": "Interest",
       "type": "mmf",
-      "rate": 2.25,
-      "rate_note": "Net of the 0.26% yearly cost. Variable",
+      "rate": 2.32,
+      "rate_note": "Net of the 0.26% yearly cost, as of 10 November 2026. Variable",
       "min": 0,
       "max": null,
       "protection": "investor",
@@ -674,8 +675,8 @@
       "kind": "broker",
       "product": "Interest on cash (IBKR Pro)",
       "type": "instant",
-      "rate": 1.985,
-      "rate_note": "Benchmark minus 0.5%, as of 16 November 2026. Variable",
+      "rate": 2.047,
+      "rate_note": "Benchmark minus 0.5%, as of 1 December 2026. Variable",
       "min": 10000,
       "min_note": "No interest on the first 10,000€",
       "max": null,
@@ -849,8 +850,8 @@
       "kind": "marketplace",
       "product": "Deposit marketplace",
       "type": "fixed",
-      "rate": 4.25,
-      "rate_note": "Top rate on the German platform, at 120 months. Varies by market and partner bank",
+      "rate": 4.15,
+      "rate_note": "Top rate on the German platform, at 120 months, as of December 2026. Varies by market and partner bank",
       "min": 0,
       "max": null,
       "protection": "dgs",
@@ -942,9 +943,9 @@
       "type": "fixed",
       "rate": 3.6,
       "terms": {
-        "3": 3.0,
-        "6": 3.15,
-        "12": 3.5,
+        "3": 3.1,
+        "6": 3.25,
+        "12": 3.55,
         "24": 3.6
       },
       "rate_note": "Rate fixed for the term",
@@ -970,13 +971,13 @@
       "kind": "bank",
       "product": "Fixed-term savings account",
       "type": "fixed",
-      "rate": 3.24,
+      "rate": 3.7,
       "terms": {
-        "3": 2.29,
-        "6": 2.42,
+        "3": 3.3,
+        "6": 3.4,
         "9": 2.54,
-        "12": 2.95,
-        "18": 3.11,
+        "12": 3.57,
+        "18": 3.7,
         "24": 3.15,
         "36": 3.19,
         "48": 3.24
