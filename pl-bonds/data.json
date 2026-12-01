@@ -1,25 +1,25 @@
 {
-  "emission": "2026-11",
+  "emission": "2026-12",
   "emissionLabel": {
-    "pl": "listopad 2026",
-    "en": "November 2026"
+    "pl": "grudzień 2026",
+    "en": "December 2026"
   },
   "source": "https://www.obligacjeskarbowe.pl/",
-  "checked": "2026-11-01",
+  "checked": "2026-12-01",
   "nbp": {
     "rate": 3.75,
     "since": "2026-03-05"
   },
   "cpi": {
-    "latest": 4.1,
+    "latest": 3.5,
     "month": {
-      "pl": "wrzesień 2026",
-      "en": "September 2026"
+      "pl": "październik 2026",
+      "en": "October 2026"
     }
   },
   "bonds": {
     "OTS": {
-      "series": "OTS0227",
+      "series": "OTS0327",
       "months": 3,
       "first": 2.0,
       "margin": null,
@@ -30,7 +30,7 @@
       "ike": false
     },
     "ROR": {
-      "series": "ROR1127",
+      "series": "ROR1227",
       "months": 12,
       "first": 4.0,
       "margin": 0.0,
@@ -41,7 +41,7 @@
       "ike": true
     },
     "DOR": {
-      "series": "DOR1128",
+      "series": "DOR1228",
       "months": 24,
       "first": 4.15,
       "margin": 0.15,
@@ -52,7 +52,7 @@
       "ike": true
     },
     "TOS": {
-      "series": "TOS1129",
+      "series": "TOS1229",
       "months": 36,
       "first": 4.4,
       "margin": null,
@@ -63,7 +63,7 @@
       "ike": true
     },
     "COI": {
-      "series": "COI1130",
+      "series": "COI1230",
       "months": 48,
       "first": 4.75,
       "margin": 1.5,
@@ -74,7 +74,7 @@
       "ike": true
     },
     "EDO": {
-      "series": "EDO1136",
+      "series": "EDO1236",
       "months": 120,
       "first": 5.35,
       "margin": 2.0,
@@ -85,7 +85,7 @@
       "ike": true
     },
     "ROS": {
-      "series": "ROS1132",
+      "series": "ROS1232",
       "months": 72,
       "first": 5.0,
       "margin": 2.0,
@@ -96,7 +96,7 @@
       "ike": false
     },
     "ROD": {
-      "series": "ROD1138",
+      "series": "ROD1238",
       "months": 144,
       "first": 5.6,
       "margin": 2.5,
