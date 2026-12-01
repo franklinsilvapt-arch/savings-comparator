@@ -30,6 +30,8 @@ Sources and reasoning in verificacao/2026-12-01/relatorio.md and adenda.md.
   raisin         4.25% -> 4.15%   raisin.com/de-de/festgeld, "Festgeld-Vergleich
                                   12/2026: Bis zu 4,15 % p. a.", 120 months,
                                   "Zuletzt aktualisiert: Dezember 2026"
+  revolut PL     2.25% -> 2.70%   revolut.com/en-PL footnote, "up to 5% in PLN
+                                  and 2.7% in EUR per year in the Ultra plan"
   lightyear-vaults 2.48% -> 2.53% lightyear.com/pt-pt/vaults on 1 Dec 2026. The
                                   en-eu page showed 2.54% and the pricing page
                                   2.51% the same day: the yield tracks the ECB
@@ -43,16 +45,12 @@ Left alone on purpose:
                  own pages. The 0.30 / 0.50 / 1.50 tiers on file match what a
                  search summary reports, but that is not a primary source, so
                  nothing moves.
-  trade-republic stays as it is. Franklin saw 4% with no end date in sight, but
-                 the entry says "until 1 March 2027" and that sentence only
-                 comes out once someone can read the page itself.
+  trade-republic stays as it is. Franklin's decision on 2026-12-01: the 4% and
+                 the 1 March 2027 end date both stay.
   revolut-savings  the Lithuanian page now says "The maximum deposit amount is
                  EUR 5,000,000" while the Dutch page keeps "maximum eligible
                  deposit amount is EUR 100,000". Different wording, possibly a
-                 different limit, so max is left at 100000. The Polish figures
-                 are also unconfirmed: revolut.com/en-PL says "up to 3,25%" in
-                 the body and "up to 5% in PLN and 2.7% in EUR" in a footnote,
-                 which contradicts both each other and the 2.25 on file.
+                 different limit, so max is left at 100000.
 
 It also changes two strings in scripts/template.js:
   - the N26 referral code in the OFFER map, from nunodanm36988c to
@@ -66,9 +64,9 @@ It also changes two strings in scripts/template.js:
     redirect in Webflow the same day.
 
 IMPORTANT about scripts/template.js: the workflow's commit step must include it.
-Without it the built savings-comparator.js would carry the new values while the
-template still held the old ones, and the next unrelated build would silently
-put the old ones back.
+Franklin added it to the git add line on 2026-12-01. Without it the built
+savings-comparator.js would carry the new values while the template still held
+the old ones, and the next unrelated build would silently put the old ones back.
 
 Usage:  python3 verificacao/2026-12-01/apply.py
         python3 verificacao/2026-12-01/apply.py --dry-run
@@ -151,7 +149,24 @@ setf("raisin", "rate_note",
      "Top rate on the German platform, at 120 months. Varies by market and partner bank",
      "Top rate on the German platform, at 120 months, as of December 2026. Varies by market and partner bank")
 
-# 8. Lightyear Savings Vaults
+# 8. Revolut Poland. Franklin's instruction on 2026-12-01 was to follow what
+#    Revolut's own page says. revolut.com/en-PL carries two figures: the body
+#    says "up to 3,25% interest per year on savings" without naming a currency,
+#    and footnote 1 says "up to 5% in PLN and 2.7% in EUR per year in the Ultra
+#    plan". The footnote is the specific one, so the euro figure goes to 2.70%.
+#    The pl-PL savings page refuses automated reading and the en-PL savings page
+#    renders its rates without text, so the homepage is the readable source.
+PL = (A.get("revolut-savings", {}).get("by_country") or {}).get("PL")
+setf("revolut-savings PL", "rate", 2.25, 2.7, where=PL)
+setf("revolut-savings PL", "rate_note",
+     "Up to 2.25% on euros and up to 3.25% on złoty (PLN), depending on your plan. Variable",
+     "Up to 2.70% on euros and up to 5% on złoty (PLN), both on the Ultra plan. Revolut's Polish site also shows a headline of up to 3,25% without naming a currency. Checked on 1 December 2026. Variable",
+     where=PL)
+setf("revolut-savings PL", "source_url",
+     "https://www.revolut.com/pl-PL/savings/",
+     "https://www.revolut.com/en-PL/", where=PL)
+
+# 9. Lightyear Savings Vaults
 setf("lightyear-vaults", "rate", 2.48, 2.53)
 setf("lightyear-vaults", "rate_note",
      "APY, tracks the ECB overnight rate, as of 16 November 2026. Variable",
@@ -159,9 +174,9 @@ setf("lightyear-vaults", "rate_note",
 
 setf("meta", "verified", "2026-11-16", "2026-12-01", where=d["meta"])
 
-# 9 and 10. Two one-line changes in scripts/template.js.
-#    9. The N26 referral code in the OFFER map.
-#   10. The Trade Republic affiliate slug in the AFF map, from /visit/trade-republic
+# 10 and 11. Two one-line changes in scripts/template.js.
+#   10. The N26 referral code in the OFFER map.
+#   11. The Trade Republic affiliate slug in the AFF map, from /visit/trade-republic
 #       to /visit/traderepublic. Franklin's decision on 2026-12-01: the site is
 #       standardising on the unhyphenated slug, and the redirect now exists.
 TPL_TROCAS = [
