@@ -5,7 +5,7 @@ Approved by Franklin on 2026-12-01. Every change carries a guard on the current
 value. If any field is not what the patch expects, nothing is written and the
 script exits 1.
 
-Sources and reasoning in verificacao/2026-12-01/relatorio.md.
+Sources and reasoning in verificacao/2026-12-01/relatorio.md and adenda.md.
 
   trading212-eu  4.20% -> 2.80%   The promotional rate ran until 30 Nov 2026 and
                                   is over. trading212.com/pt/interest-on-cash
@@ -43,16 +43,22 @@ Left alone on purpose:
                  deposit amount is EUR 100,000". Different wording, possibly a
                  different limit, so max is left at 100000.
 
-It also changes one string in scripts/template.js: the N26 referral code in the
-OFFER map, from nunodanm36988c to pedrohea74771c, which is the code the article
-/articles/n26-promo-code prints. Franklin's decision on 2026-12-01 was to change
-the code only and leave the offer text as it is, even though the article says new
-customers get no welcome bonus. That mismatch stays recorded in the report.
+It also changes two strings in scripts/template.js:
+  - the N26 referral code in the OFFER map, from nunodanm36988c to
+    pedrohea74771c, which is the code the article /articles/n26-promo-code
+    prints. Franklin's decision on 2026-12-01 was to change the code only and
+    leave the offer text as it is, even though the article says new customers
+    get no welcome bonus. That mismatch stays recorded in the report.
+  - the Trade Republic affiliate slug in the AFF map, from
+    /visit/trade-republic to /visit/traderepublic. Franklin's decision on
+    2026-12-01 was to standardise on the unhyphenated slug. WARNING: this only
+    works once /visit/traderepublic exists on eupersonalfinance.eu. Until then
+    the Trade Republic clicks go nowhere.
 
 IMPORTANT about scripts/template.js: the workflow's commit step must include it.
-Without it the built savings-comparator.js would carry the new code while the
-template still held the old one, and the next unrelated build would silently put
-the old code back.
+Without it the built savings-comparator.js would carry the new values while the
+template still held the old ones, and the next unrelated build would silently
+put the old ones back.
 
 Usage:  python3 verificacao/2026-12-01/apply.py
         python3 verificacao/2026-12-01/apply.py --dry-run
@@ -137,16 +143,26 @@ setf("raisin", "rate_note",
 
 setf("meta", "verified", "2026-11-16", "2026-12-01", where=d["meta"])
 
-# 8. N26 referral code in the OFFER map of scripts/template.js
-TPL_OLD = '"n26-savings":{t:"Up to €35 welcome bonus",c:"nunodanm36988c",a:"/articles/n26-promo-code"}'
-TPL_NEW = '"n26-savings":{t:"Up to €35 welcome bonus",c:"pedrohea74771c",a:"/articles/n26-promo-code"}'
+# 8 and 9. Two one-line changes in scripts/template.js.
+#    8. The N26 referral code in the OFFER map.
+#    9. The Trade Republic affiliate slug in the AFF map, from /visit/trade-republic
+#       to /visit/traderepublic. Franklin's decision on 2026-12-01: the site is
+#       standardising on the unhyphenated slug. This only works once
+#       /visit/traderepublic exists on eupersonalfinance.eu.
+TPL_TROCAS = [
+    ('"n26-savings":{t:"Up to €35 welcome bonus",c:"nunodanm36988c",a:"/articles/n26-promo-code"}',
+     '"n26-savings":{t:"Up to €35 welcome bonus",c:"pedrohea74771c",a:"/articles/n26-promo-code"}',
+     "n26-savings", "OFFER code", "nunodanm36988c -> pedrohea74771c"),
+    ('"trade-republic":"https://www.eupersonalfinance.eu/visit/trade-republic"',
+     '"trade-republic":"https://www.eupersonalfinance.eu/visit/traderepublic"',
+     "trade-republic", "AFF link", "/visit/trade-republic -> /visit/traderepublic"),
+]
 tpl = TEMPLATE.read_text(encoding="utf-8")
-hits = tpl.count(TPL_OLD)
-if guard(hits == 1, "scripts/template.js: found %d occurrences of the N26 offer line, wanted 1" % hits):
-    tpl = tpl.replace(TPL_OLD, TPL_NEW)
-    done.append("%-18s %-14s nunodanm36988c -> pedrohea74771c" % ("n26-savings", "OFFER code"))
-else:
-    tpl = None
+for old, new, aid, what, label in TPL_TROCAS:
+    hits = tpl.count(old)
+    if guard(hits == 1, "scripts/template.js: found %d occurrences of the %s line, wanted 1" % (hits, aid)):
+        tpl = tpl.replace(old, new)
+        done.append("%-18s %-14s %s" % (aid, what, label))
 
 for x in done:
     print("  ", x)
