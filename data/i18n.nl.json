@@ -110,14 +110,14 @@
   },
   "trading212-eu": {
    "product": "Rente op je saldo (Trading 212 EU GmbH)",
-   "rate_note": "4,20% actietarief voor rekeningen geopend tot en met 30 november 2026, gedurende 4 maanden, tot een saldo van €100.000. Standaardrente 2,50%",
+   "rate_note": "2,80% op euro's, over een saldo tot €100.000. Dagelijks uitbetaald, geen minimum. Variabel",
    "paid": "Dagelijks opgebouwd en uitbetaald",
    "countries_source": "officiële lijst per juridische entiteit",
    "protection_scheme": "Duitsland",
    "notes": [
     "Alleen voor klanten van Trading 212 EU GmbH, onder toezicht van BaFin. Klanten van de Cypriotische entiteit krijgen een andere, zwakkere bescherming: zie de aparte regel.",
     "Als je rente aanzet, gaat een deel van je geld naar geldmarktfondsen, die niet onder de depositogarantie vallen.",
-    "Actievoorwaarden op 3 november 2026 bevestigd in de Invest Promo Rate Terms van Trading 212: actieperiode tot en met 30 november 2026, depositorente van de ECB plus 1,70 procentpunt, gedurende vier maanden, tot een saldo van €100.000. Met de ECB op 2,50% is dat 4,20%. De standaardrente op euro's is 2,50%."
+    "Het actietarief van 4,20% liep tot en met 30 november 2026 en is afgelopen. Op 1 december 2026 toonde de eigen rentepagina van Trading 212 2,80% op euro's, over een saldo tot €100.000, zonder actietarief. Vanaf 3 december 2026 geldt het plafond van €100.000 voor alle klanten van Trading 212 EU GmbH, per rekening (Invest en CFD apart) en alleen voor euro's: geld boven €100.000 levert 0% op."
    ]
   },
   "trading212-cy": {
