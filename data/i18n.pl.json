@@ -109,14 +109,14 @@
   },
   "trading212-eu": {
    "product": "Odsetki od środków (Trading 212 EU GmbH)",
-   "rate_note": "4,20% promocyjnie dla kont otwartych do 30 listopada 2026, przez 4 miesiące, do salda 100 000 EUR. Stawka standardowa 2,50%",
+   "rate_note": "2,80% od euro, do salda 100 000 EUR. Wypłacane codziennie, bez minimum. Zmienne",
    "paid": "Naliczane i wypłacane codziennie",
    "countries_source": "oficjalna lista według podmiotu prawnego",
    "protection_scheme": "Niemcy",
    "notes": [
     "Tylko dla klientów Trading 212 EU GmbH, nadzorowanego przez BaFin. Klienci podmiotu cypryjskiego mają inną, słabszą ochronę: zobacz osobną pozycję.",
     "Jeśli włączysz odsetki, część środków trafia do funduszy rynku pieniężnego, które nie są objęte gwarancją depozytów.",
-    "Warunki promocji potwierdzone 3 listopada 2026 w regulaminie Invest Promo Rate Terms Trading 212: kampania do 30 listopada 2026, stopa depozytowa EBC plus 1,70 punktu procentowego, przez cztery miesiące, do salda 100 000 EUR. Przy stopie EBC 2,50% daje to 4,20%. Standardowa stawka w euro to 2,50%. Promocja dotyczy tylko Trading 212 EU GmbH, a nie klientów z Polski."
+    "Promocyjna stawka 4,20% obowiązywała do 30 listopada 2026 i się zakończyła. 1 grudnia 2026 strona Trading 212 pokazywała 2,80% od euro, do salda 100 000 EUR, bez stawki promocyjnej. Od 3 grudnia 2026 limit 100 000 EUR obowiązuje wszystkich klientów Trading 212 EU GmbH, osobno dla każdego konta (Invest i CFD) i tylko dla euro: środki powyżej 100 000 EUR dają 0%. Dotyczy to tylko Trading 212 EU GmbH, a nie klientów z Polski."
    ]
   },
   "trading212-cy": {
