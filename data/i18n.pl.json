@@ -137,7 +137,7 @@
   },
   "scalable-instant": {
    "product": "Odsetki od środków",
-   "rate_note": "Zmienne, weryfikowane co miesiąc, bez limitu salda",
+   "rate_note": "2,60% do 31 grudnia 2026 i 2,85% od 1 stycznia 2027, bez limitu salda. Na niemieckiej stronie nowi klienci od 15 grudnia 2026 dostają 6% od maksymalnie 10 000 € od 1 stycznia do 1 marca 2027. Zmienne",
    "paid": "Księgowane co miesiąc",
    "countries_source": "oficjalna lista",
    "protection_scheme": "Niemcy",
@@ -181,6 +181,7 @@
   "revolut-savings": {
    "product": "Instant Access Savings",
    "rate_note": "Od 1,50% do 2,75% w zależności od planu, 2,75% w Ultra. Plany Standard i Plus dostają 1,50% od pierwszych 5000 €. Zmienne",
+   "max_note": "Maksymalna kwota wpłaty to 5 000 000 €. Gwarancja depozytów nadal kończy się na 100 000 €",
    "paid": "Wypłacane codziennie",
    "countries_source": "oficjalna lista obsługiwanych krajów",
    "protection_scheme": "Litwa",
@@ -232,7 +233,7 @@
   },
   "ibkr-cash": {
    "product": "Odsetki od środków (IBKR Pro)",
-   "rate_note": "Stopa referencyjna minus 0,5%, stan na 20 października 2026. Zmienne",
+   "rate_note": "Stopa referencyjna minus 0,5%, stan na 16 grudnia 2026. Zmienne",
    "min_note": "Brak odsetek od pierwszych 10 000 €",
    "paid": "Naliczane codziennie, wypłacane co miesiąc",
    "countries_source": "oficjalna lista dostępnych krajów",
@@ -243,7 +244,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "Stopa referencyjna minus 0,5%, stan na 20 października 2026. Zmienne. Od środków w złotych IBKR nie płaci nic do 400 000 zł, a powyżej tej kwoty 1,795%"
+     "rate_note": "Stopa referencyjna minus 0,5%, stan na 16 grudnia 2026. Zmienne. Od środków w złotych IBKR nie płaci nic do 400 000 zł, a powyżej tej kwoty 1,519%"
     }
    }
   },
@@ -260,7 +261,7 @@
   },
   "bluor-fixed": {
    "product": "Lokata terminowa",
-   "rate_note": "Oprocentowanie stałe przez cały okres",
+   "rate_note": "Oprocentowanie stałe przez cały okres. 4,25% to świąteczna lokata na 12 miesięcy, bez podanej daty zakończenia. Sprawdzono 16 grudnia 2026",
    "paid": "Na koniec okresu",
    "countries_source": "reguła: \"service available to EU residents\"",
    "protection_scheme": "Łotwa",
