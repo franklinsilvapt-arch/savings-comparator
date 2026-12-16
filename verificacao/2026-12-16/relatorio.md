@@ -25,3 +25,42 @@ Nada foi aplicado em `data/accounts.json`. `meta.verified` fica em 2026-12-01. N
 ## Não consegui confirmar
 
 Nenhuma das 19 contas ficou confirmada, por isso todas bloqueiam a data.
+
+---
+
+# Segunda passagem, com o Franklin presente (10:00 a 10:25 UTC)
+
+## Aplicado
+
+`apply-auto.py`. [Dry run](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/49772489522) e [aplicação](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/49772558381), ambos com success.
+
+| entry | from | to |
+|---|---|---|
+| klarna-fixed | 3.70% top, 3.57% at 12 months | 3.24% top, 3.07% at 12 months |
+| ibkr-cash | 2.047% | 1.917%, złoty 1.519% |
+| bunq-term | 2.11% top | 2.51% top |
+| bigbank-de | 3.60% top | 3.70% top |
+| bluor-fixed | 2.80% top | 4.25%, 12-month Christmas deposit |
+| raisin | 4.15% | 4.05% at 120 months |
+| revolut-savings | max €100,000 | max €5,000,000 |
+| scalable-instant | 2.60% | 2.60%, note adds 2.85% from 1 January 2027 |
+
+BluOr Bank: a página não diz quando acaba o "Christmas deposit". Com 4.25% passa a primeiro em 21 dos 22 países com página, e segundo na Polónia. Convém vigiar.
+
+Traduções NL e PL atualizadas. Webflow: resumos dos 22 países, mais NL e PL, só no staging. O resumo inglês da Polónia estava atrasado (9 contas) e passou a 10, como nos dados e no texto polaco.
+
+## Por decidir
+
+- `bluor-fixed`, countries. A página aceita agora residentes na UE, no EEE, no Reino Unido e na Suíça. Temos só a UE. Juntaria IS, LI e NO, que não têm página própria.
+- Contagens na descrição SEO que não batem certo com os dados: Alemanha diz 16 e são 15, Áustria diz 15 e são 14, Polónia em inglês diz 9 e são 10.
+- `trade-republic`, Germany. A página da Alemanha no site, editada a 15/12, fala em 5% até €20,000 até 1 February 2027. Os dados dizem que não há oferta para novos clientes.
+- `revolut-savings`, Netherlands. A ficha legal dá 2.50% a 2.75%. A página do produto não diz a taxa por plano. Temos 3.50%.
+- `scalable-fixed`. A página fala num prazo de 4 meses, sem taxa.
+
+## Confirmado
+
+bunq Easy Savings, Scalable Festgeld, MeDirect, Openbank ES, Revolut Lituânia e Polónia, países da Trading 212 e da N26.
+
+## Não consegui confirmar, bloqueia a data
+
+Trade Republic, Trading 212 (taxa), N26 (taxas), Wise (cópia de outubro), Lightyear (2.52% e 2.54%), Revolut NL e BUX (taxa do plano Plus).
