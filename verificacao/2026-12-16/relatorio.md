@@ -64,3 +64,15 @@ bunq Easy Savings, Scalable Festgeld, MeDirect, Openbank ES, Revolut Lituânia e
 ## Não consegui confirmar, bloqueia a data
 
 Trade Republic, Trading 212 (taxa), N26 (taxas), Wise (cópia de outubro), Lightyear (2.52% e 2.54%), Revolut NL e BUX (taxa do plano Plus).
+
+---
+
+# Terceira passagem, com o que o Franklin enviou e aprovou
+
+`apply-auto-2.py`. [Dry run](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/49776290840) e [aplicação](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/49776359489), ambos com success.
+
+- `trade-republic`, Germany: 5.00% for new clients on up to €20,000 until 1 February 2027 (imagem de traderepublic.com/en-de).
+- `trading212-eu` 2.80% e złoty 2.25% reconfirmados (imagem de trading212.com).
+- `bluor-fixed`: entram IS, LI e NO. Nota nova com a retenção letã de 25.5% para não residentes (https://bluorbank.lv/storage/dokumenti/visparejie-dokumenti/1-visparejie-dokumenti/en-wht-instrukcija-2025.pdf).
+- Traduções NL e PL atualizadas.
+- Webflow, só staging: resumo e notas da Alemanha, descrição SEO da Alemanha (15), da Áustria (14) e da Polónia em inglês (10).
