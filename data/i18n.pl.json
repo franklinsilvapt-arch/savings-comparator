@@ -25,7 +25,7 @@
  "accounts": {
   "trade-republic": {
    "product": "Odsetki od środków",
-   "rate_note": "4,00% dla nowych klientów w 15 krajach do 1 marca 2027, do 20 000 €. Standardowo 2,50%. Bez promocji dla nowych klientów w Niemczech i we Francji. Sprawdzono 13 listopada 2026. Zmienne",
+   "rate_note": "4,00% dla nowych klientów w 15 krajach do 1 marca 2027, do 20 000 €. Standardowo 2,50%. W Niemczech 5,00% dla nowych klientów do 1 lutego 2027. Bez promocji dla nowych klientów we Francji. Sprawdzono 13 listopada 2026, Niemcy 16 grudnia 2026. Zmienne",
    "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%, bez limitu",
    "paid": "Naliczane codziennie, wypłacane co miesiąc",
    "countries_source": "oficjalna lista",
@@ -96,7 +96,8 @@
      "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
     },
     "DE": {
-     "rate_note": "2,50% (stopa depozytowa EBC) od całego salda, bez limitu i bez promocji dla nowych klientów. Sprawdzono 12 listopada 2026. Zmienne"
+     "rate_note": "5,00% dla nowych klientów do 1 lutego 2027, do 20 000 €, po włączeniu odsetek w aplikacji. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 16 grudnia 2026. Zmienne",
+     "max_note": "5,00% do 20 000 €. Powyżej tej kwoty 2,50%"
     },
     "FR": {
      "rate_note": "2,50% (stopa depozytowa EBC) od całego salda, bez limitu i bez promocji dla nowych klientów. Sprawdzono 13 listopada 2026. Zmienne"
@@ -116,7 +117,7 @@
    "notes": [
     "Tylko dla klientów Trading 212 EU GmbH, nadzorowanego przez BaFin. Klienci podmiotu cypryjskiego mają inną, słabszą ochronę: zobacz osobną pozycję.",
     "Jeśli włączysz odsetki, część środków trafia do funduszy rynku pieniężnego, które nie są objęte gwarancją depozytów.",
-    "Promocyjna stawka 4,20% obowiązywała do 30 listopada 2026 i się zakończyła. 1 grudnia 2026 strona Trading 212 pokazywała 2,80% od euro, do salda 100 000 EUR, bez stawki promocyjnej. Od 3 grudnia 2026 limit 100 000 EUR obowiązuje wszystkich klientów Trading 212 EU GmbH, osobno dla każdego konta (Invest i CFD) i tylko dla euro: środki powyżej 100 000 EUR dają 0%. Dotyczy to tylko Trading 212 EU GmbH, a nie klientów z Polski."
+    "Promocyjna stawka 4,20% obowiązywała do 30 listopada 2026 i się zakończyła. 16 grudnia 2026 strona Trading 212 pokazywała 2,80% od euro, do salda 100 000 EUR, bez stawki promocyjnej. Od 3 grudnia 2026 limit 100 000 EUR obowiązuje wszystkich klientów Trading 212 EU GmbH, osobno dla każdego konta (Invest i CFD) i tylko dla euro: środki powyżej 100 000 EUR dają 0%. Dotyczy to tylko Trading 212 EU GmbH, a nie klientów z Polski."
    ]
   },
   "trading212-cy": {
@@ -131,7 +132,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "2,25% od środków w złotych (PLN), według strony z oprocentowaniem Trading 212 z 21 października 2026. Od euro stawka wynosi 2,50%, zgodnie ze stopą depozytową EBC. Zmienne"
+     "rate_note": "2,25% od środków w złotych (PLN), według strony z oprocentowaniem Trading 212 z 16 grudnia 2026. Od euro stawka wynosi 2,50%, zgodnie ze stopą depozytową EBC. Zmienne"
     }
    }
   },
@@ -263,10 +264,11 @@
    "product": "Lokata terminowa",
    "rate_note": "Oprocentowanie stałe przez cały okres. 4,25% to świąteczna lokata na 12 miesięcy, bez podanej daty zakończenia. Sprawdzono 16 grudnia 2026",
    "paid": "Na koniec okresu",
-   "countries_source": "reguła: \"service available to EU residents\"",
+   "countries_source": "reguła: bank przyjmuje rezydentów UE, EOG, Wielkiej Brytanii i Szwajcarii",
    "protection_scheme": "Łotwa",
    "notes": [
-    "Lokatę można założyć zdalnie, bez otwierania rachunku bieżącego."
+    "Lokatę można założyć zdalnie, bez otwierania rachunku bieżącego.",
+    "Łotwa pobiera 25,5% podatku od odsetek wypłacanych nierezydentom. Certyfikat rezydencji podatkowej, przesłany do banku co najmniej dwa miesiące przed wypłatą odsetek, może obniżyć go do stawki z umowy podatkowej z Twoim krajem."
    ]
   },
   "raisin": {

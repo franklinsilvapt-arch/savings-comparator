@@ -26,7 +26,7 @@
  "accounts": {
   "trade-republic": {
    "product": "Rente op je saldo",
-   "rate_note": "4,00% voor nieuwe klanten in 15 landen tot 1 maart 2027, tot 20.000€. Standaard 2,50%. Geen actie voor nieuwe klanten in Duitsland en Frankrijk. Gecontroleerd op 13 november 2026. Variabel",
+   "rate_note": "4,00% voor nieuwe klanten in 15 landen tot 1 maart 2027, tot 20.000€. Standaard 2,50%. In Duitsland 5,00% voor nieuwe klanten tot 1 februari 2027. Geen actie voor nieuwe klanten in Frankrijk. Gecontroleerd op 13 november 2026, Duitsland op 16 december 2026. Variabel",
    "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%, zonder plafond",
    "paid": "Dagelijks opgebouwd, maandelijks uitbetaald",
    "countries_source": "officiële lijst",
@@ -97,7 +97,8 @@
      "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
     },
     "DE": {
-     "rate_note": "2,50% (depositorente van de ECB) over je hele saldo, zonder plafond en zonder actie voor nieuwe klanten. Gecontroleerd op 12 november 2026. Variabel"
+     "rate_note": "5,00% voor nieuwe klanten tot 1 februari 2027, tot 20.000€, zodra je de rente in de app activeert. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 16 december 2026. Variabel",
+     "max_note": "5,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
     },
     "FR": {
      "rate_note": "2,50% (depositorente van de ECB) over je hele saldo, zonder plafond en zonder actie voor nieuwe klanten. Gecontroleerd op 13 november 2026. Variabel"
@@ -117,7 +118,7 @@
    "notes": [
     "Alleen voor klanten van Trading 212 EU GmbH, onder toezicht van BaFin. Klanten van de Cypriotische entiteit krijgen een andere, zwakkere bescherming: zie de aparte regel.",
     "Als je rente aanzet, gaat een deel van je geld naar geldmarktfondsen, die niet onder de depositogarantie vallen.",
-    "Het actietarief van 4,20% liep tot en met 30 november 2026 en is afgelopen. Op 1 december 2026 toonde de eigen rentepagina van Trading 212 2,80% op euro's, over een saldo tot €100.000, zonder actietarief. Vanaf 3 december 2026 geldt het plafond van €100.000 voor alle klanten van Trading 212 EU GmbH, per rekening (Invest en CFD apart) en alleen voor euro's: geld boven €100.000 levert 0% op."
+    "Het actietarief van 4,20% liep tot en met 30 november 2026 en is afgelopen. Op 16 december 2026 toonde de eigen rentepagina van Trading 212 2,80% op euro's, over een saldo tot €100.000, zonder actietarief. Vanaf 3 december 2026 geldt het plafond van €100.000 voor alle klanten van Trading 212 EU GmbH, per rekening (Invest en CFD apart) en alleen voor euro's: geld boven €100.000 levert 0% op."
    ]
   },
   "trading212-cy": {
@@ -132,7 +133,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "2,25% over geld in zloty (PLN), volgens de rentepagina van Trading 212 op 21 oktober 2026. Op euro is de rente 2,50%, in lijn met de depositorente van de ECB. Variabel"
+     "rate_note": "2,25% over geld in zloty (PLN), volgens de rentepagina van Trading 212 op 16 december 2026. Op euro is de rente 2,50%, in lijn met de depositorente van de ECB. Variabel"
     }
    }
   },
@@ -264,10 +265,11 @@
    "product": "Termijndeposito",
    "rate_note": "Rente vast voor de looptijd. 4,25% is het kerstdeposito van 12 maanden, zonder gepubliceerde einddatum. Gecontroleerd op 16 december 2026",
    "paid": "Op de einddatum",
-   "countries_source": "regel: \"service available to EU residents\"",
+   "countries_source": "regel: de bank accepteert inwoners van de EU, de EER, het VK en Zwitserland",
    "protection_scheme": "Letland",
    "notes": [
-    "Je kunt het deposito op afstand plaatsen zonder een betaalrekening te openen."
+    "Je kunt het deposito op afstand plaatsen zonder een betaalrekening te openen.",
+    "Letland houdt 25,5% in op rente die aan niet-inwoners wordt betaald. Met een fiscale woonplaatsverklaring, minstens twee maanden voor de rentebetaling bij de bank ingediend, kan dat dalen tot het tarief in het belastingverdrag met jouw land."
    ]
   },
   "raisin": {
