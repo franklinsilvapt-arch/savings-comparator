@@ -46,7 +46,7 @@
       "product": "Interest on cash",
       "type": "instant",
       "rate": 4.0,
-      "rate_note": "4.00% for new clients in 15 countries until 1 March 2027, on up to 20,000€; 2.50% standard. No new-client offer in Germany or France. Checked on 13 November 2026. Variable",
+      "rate_note": "4.00% for new clients in 15 countries until 1 March 2027, on up to 20,000€; 2.50% standard. In Germany, 5.00% for new clients until 1 February 2027. No new-client offer in France. Checked on 13 November 2026, Germany on 16 December 2026. Variable",
       "min": 0,
       "max": 20000,
       "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.50%, with no cap",
@@ -188,10 +188,11 @@
           "source_url": "https://traderepublic.com/en-sk/interest"
         },
         "DE": {
-          "rate": 2.5,
-          "rate_note": "2.50% (ECB deposit rate) on all cash, no cap and no new-client promotion. Checked on 12 November 2026. Variable",
-          "max": null,
-          "source_url": "https://traderepublic.com/en-de/interest"
+          "rate": 5.0,
+          "rate_note": "5.00% for new clients until 1 February 2027, on up to 20,000€, once you activate interest in the app. Existing clients and balances above the cap earn 2.50% (ECB deposit rate). Checked on 16 December 2026. Variable",
+          "max": 20000,
+          "source_url": "https://traderepublic.com/en-de",
+          "max_note": "5.00% applies up to 20,000€. Cash above that earns 2.50%"
         },
         "FR": {
           "rate": 2.5,
@@ -244,7 +245,7 @@
       "notes": [
         "Only for clients of Trading 212 EU GmbH, which is supervised by BaFin. Clients of the Cypriot entity get a different, weaker protection: see the separate entry.",
         "If you switch interest on, part of your cash goes into qualifying money market funds, which are not covered by the deposit guarantee.",
-        "The 4.20% promotional rate ran until 30 November 2026 and has ended. On 1 December 2026 Trading 212's own interest page showed 2.80% on euros, on balances up to €100,000, with no promotional rate advertised. The page refuses automated reading, so the figure was read on screen."
+        "The 4.20% promotional rate ran until 30 November 2026 and has ended. On 16 December 2026 Trading 212's own interest page showed 2.80% on euros, on balances up to €100,000, with no promotional rate advertised. The page refuses automated reading, so the figure was read on screen."
       ]
     },
     {
@@ -288,7 +289,7 @@
       "by_country": {
         "PL": {
           "rate": 2.25,
-          "rate_note": "2.25% on cash in złoty (PLN), as shown on Trading 212's interest page on 21 October 2026. On euros the rate is 2.50%, in line with the ECB deposit rate. Variable"
+          "rate_note": "2.25% on cash in złoty (PLN), as shown on Trading 212's interest page on 16 December 2026. On euros the rate is 2.50%, in line with the ECB deposit rate. Variable"
         }
       }
     },
@@ -821,13 +822,16 @@
         "DE",
         "GR",
         "HU",
+        "IS",
         "IE",
         "IT",
         "LV",
+        "LI",
         "LT",
         "LU",
         "MT",
         "NL",
+        "NO",
         "PL",
         "PT",
         "RO",
@@ -836,12 +840,13 @@
         "ES",
         "SE"
       ],
-      "countries_source": "rule: \"service available to EU residents\"",
+      "countries_source": "rule: the bank accepts residents of the EU, the EEA, the UK and Switzerland",
       "paid": "At maturity",
       "url": "https://www.bluorbank.lv/en/deposit",
       "source_url": "https://www.bluorbank.lv/en/deposit",
       "notes": [
-        "You can place the deposit remotely without opening a current account."
+        "You can place the deposit remotely without opening a current account.",
+        "Latvia withholds 25.5% on interest paid to non-residents. A tax residence certificate, sent to the bank at least two months before the interest is paid, can lower that to the rate in your country's tax treaty."
       ]
     },
     {
