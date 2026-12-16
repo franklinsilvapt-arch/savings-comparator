@@ -160,14 +160,28 @@
   },
   "bunq-savings": {
    "product": "Easy Savings",
-   "rate_note": "Stawka początkowa 1,61% od pierwszych 10 000 € i 1,51% powyżej tej kwoty. Stawka bonusowa 3,11% powyżej Twojego osobistego progu. Podwyższona 15 października 2026. Wszystkie zmienne",
+   "rate_note": "Stawka bonusowa 3,11% powyżej Twojego osobistego progu. Poniżej progu 1,61% od pierwszych 10 000 € i 1,51% powyżej tej kwoty, a od 1 stycznia 2027 stała stawka 1,26%. Stawki według kraju od 15 grudnia 2026. Wszystkie zmienne",
    "max_note": "Powyżej 100 000 € odsetki nie są naliczane",
    "paid": "Kapitalizacja co tydzień",
    "countries_source": "reguła: bunq przyjmuje wnioski z krajów EOG, bez listy poszczególnych krajów",
    "protection_scheme": "Holandia",
    "notes": [
     "200 000 € ochrony na koncie wspólnym."
-   ]
+   ],
+   "by_country": {
+    "ES": {
+     "rate_note": "Stawka bonusowa 3,52% powyżej Twojego osobistego progu. Poniżej progu 1,61% od pierwszych 10 000 € i 1,51% powyżej tej kwoty, a od 1 stycznia 2027 stała stawka 1,26%. Obowiązuje od 15 grudnia 2026. Wszystkie zmienne"
+    },
+    "FR": {
+     "rate_note": "Stawka bonusowa 3,51% powyżej Twojego osobistego progu. Poniżej progu 1,61% od pierwszych 10 000 € i 1,51% powyżej tej kwoty, a od 1 stycznia 2027 stała stawka 1,26%. Obowiązuje od 15 grudnia 2026. Wszystkie zmienne"
+    },
+    "IT": {
+     "rate_note": "Stawka bonusowa 3,16% powyżej Twojego osobistego progu. Poniżej progu 1,61% od pierwszych 10 000 € i 1,51% powyżej tej kwoty, a od 1 stycznia 2027 stała stawka 1,26%. Obowiązuje od 15 grudnia 2026. Wszystkie zmienne"
+    },
+    "NL": {
+     "rate_note": "Stawka bonusowa 3,36% powyżej Twojego osobistego progu. Poniżej progu 1,61% od pierwszych 10 000 € i 1,51% powyżej tej kwoty. Obowiązuje od 15 grudnia 2026. Wszystkie zmienne"
+    }
+   }
   },
   "bunq-term": {
    "product": "Lokata terminowa",

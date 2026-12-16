@@ -161,14 +161,28 @@
   },
   "bunq-savings": {
    "product": "Easy Savings",
-   "rate_note": "Startrente 1,61% over je eerste 10.000€ en 1,51% daarboven. Bonusrente 3,11% boven je persoonlijke drempel. Verhoogd op 15 oktober 2026. Alles variabel",
+   "rate_note": "Bonusrente 3,11% boven je persoonlijke drempel. Daaronder 1,61% over je eerste 10.000€ en 1,51% daarboven, vanaf 1 januari 2027 vast 1,26%. Rentes per land sinds 15 december 2026. Alles variabel",
    "max_note": "Boven 100.000€ wordt geen rente uitgekeerd",
    "paid": "Wekelijks samengesteld",
    "countries_source": "regel: bunq accepteert aanvragen uit EER-landen, geen lijst per land gepubliceerd",
    "protection_scheme": "Nederland",
    "notes": [
     "200.000€ dekking op een en-of-rekening."
-   ]
+   ],
+   "by_country": {
+    "ES": {
+     "rate_note": "Bonusrente 3,52% boven je persoonlijke drempel. Daaronder 1,61% over je eerste 10.000€ en 1,51% daarboven, vanaf 1 januari 2027 vast 1,26%. Ingegaan op 15 december 2026. Alles variabel"
+    },
+    "FR": {
+     "rate_note": "Bonusrente 3,51% boven je persoonlijke drempel. Daaronder 1,61% over je eerste 10.000€ en 1,51% daarboven, vanaf 1 januari 2027 vast 1,26%. Ingegaan op 15 december 2026. Alles variabel"
+    },
+    "IT": {
+     "rate_note": "Bonusrente 3,16% boven je persoonlijke drempel. Daaronder 1,61% over je eerste 10.000€ en 1,51% daarboven, vanaf 1 januari 2027 vast 1,26%. Ingegaan op 15 december 2026. Alles variabel"
+    },
+    "NL": {
+     "rate_note": "Bonusrente 3,36% boven je persoonlijke drempel. Daaronder 1,61% over je eerste 10.000€ en 1,51% daarboven. Ingegaan op 15 december 2026. Alles variabel"
+    }
+   }
   },
   "bunq-term": {
    "product": "Termijndeposito",

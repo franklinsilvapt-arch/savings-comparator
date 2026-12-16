@@ -360,7 +360,29 @@
       "product": "Easy Savings",
       "type": "instant",
       "rate": 3.11,
-      "rate_note": "Starting rate 1.61% on your first 10,000€ and 1.51% above that; bonus rate 3.11% above your personal threshold. Raised on 15 October 2026. All variable",
+      "rate_note": "Bonus rate 3.11% above your personal threshold. Below it, 1.61% on your first 10,000€ and 1.51% above that, falling to a flat 1.26% from 1 January 2027. Rates set per country since 15 December 2026. All variable",
+      "by_country": {
+        "ES": {
+          "rate": 3.52,
+          "rate_note": "Bonus rate 3.52% above your personal threshold. Below it, 1.61% on your first 10,000€ and 1.51% above that, falling to a flat 1.26% from 1 January 2027. Set on 15 December 2026. All variable",
+          "source_url": "https://www.bunq.com/es-es/savings"
+        },
+        "FR": {
+          "rate": 3.51,
+          "rate_note": "Bonus rate 3.51% above your personal threshold. Below it, 1.61% on your first 10,000€ and 1.51% above that, falling to a flat 1.26% from 1 January 2027. Set on 15 December 2026. All variable",
+          "source_url": "https://www.bunq.com/fr-fr/savings"
+        },
+        "IT": {
+          "rate": 3.16,
+          "rate_note": "Bonus rate 3.16% above your personal threshold. Below it, 1.61% on your first 10,000€ and 1.51% above that, falling to a flat 1.26% from 1 January 2027. Set on 15 December 2026. All variable",
+          "source_url": "https://www.bunq.com/it-it/savings"
+        },
+        "NL": {
+          "rate": 3.36,
+          "rate_note": "Bonus rate 3.36% above your personal threshold. Below it, 1.61% on your first 10,000€ and 1.51% above that. Set on 15 December 2026. All variable",
+          "source_url": "https://www.bunq.com/nl-nl/savings"
+        }
+      },
       "min": 0,
       "max": 100000,
       "max_note": "No interest is paid on balances above 100,000€",
@@ -402,7 +424,7 @@
       "countries_source": "rule: bunq accepts applications from EEA countries, no per-country list published",
       "paid": "Compounded weekly",
       "url": "https://www.bunq.com/",
-      "source_url": "https://help.bunq.com/articles/update-to-bonus-interest-rate",
+      "source_url": "https://www.bunq.com/savings",
       "notes": [
         "200,000€ of cover on a joint account."
       ]
