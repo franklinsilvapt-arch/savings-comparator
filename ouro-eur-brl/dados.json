@@ -1,11 +1,11 @@
 {
- "eurG": 110.66,
- "brlG": 686.14,
- "xauUsd": 3701.56,
- "usdEur": 0.9299,
- "usdBrl": 5.7655,
- "data": "2026-12-15",
- "atualizadoEm": "2026-12-15T08:57:35Z",
+ "eurG": 110.45,
+ "brlG": 685.48,
+ "xauUsd": 3687.1,
+ "usdEur": 0.9317,
+ "usdBrl": 5.7825,
+ "data": "2026-12-16",
+ "atualizadoEm": "2026-12-16T05:15:10Z",
  "fonte": "api.gold-api.com (XAU/USD) x taxa de referencia do BCE",
  "hist": [
   {
@@ -1280,8 +1280,8 @@
   },
   {
    "d": "2026-12-15",
-   "eur": 110.13,
-   "brl": 682.8
+   "eur": 110.15,
+   "brl": 683.64
   }
  ]
 }
