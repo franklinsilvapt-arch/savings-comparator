@@ -299,7 +299,7 @@
       "product": "Interest on cash",
       "type": "instant",
       "rate": 2.6,
-      "rate_note": "Variable, reviewed monthly, no balance cap",
+      "rate_note": "2.60% until 31 December 2026 and 2.85% from 1 January 2027, no balance cap. On the German site, new customers from 15 December 2026 get 6% on up to 10,000€ from 1 January to 1 March 2027. Variable",
       "min": 0,
       "max": null,
       "protection": "dgs",
@@ -412,12 +412,12 @@
       "kind": "bank",
       "product": "Term Deposits",
       "type": "fixed",
-      "rate": 2.11,
+      "rate": 2.51,
       "terms": {
-        "3": 1.76,
-        "6": 1.86,
-        "12": 2.11,
-        "24": 1.91
+        "3": 2.01,
+        "6": 2.31,
+        "12": 2.51,
+        "24": 2.51
       },
       "rate_note": "Rate guaranteed for the whole term",
       "min": 1000,
@@ -474,8 +474,8 @@
       "rate": 2.75,
       "rate_note": "1.50% to 2.75% depending on your plan, 2.75% on Ultra. Standard and Plus unlock 1.50% on the first 5,000€. Variable",
       "min": 0,
-      "max": 100000,
-      "max_note": "The maximum eligible deposit amount is 100,000€",
+      "max": 5000000,
+      "max_note": "The maximum deposit amount is 5,000,000€. The deposit guarantee still stops at 100,000€",
       "protection": "dgs",
       "protection_scheme": "Lithuania",
       "protection_amount": 100000,
@@ -675,8 +675,8 @@
       "kind": "broker",
       "product": "Interest on cash (IBKR Pro)",
       "type": "instant",
-      "rate": 2.047,
-      "rate_note": "Benchmark minus 0.5%, as of 1 December 2026. Variable",
+      "rate": 1.917,
+      "rate_note": "Benchmark minus 0.5%, as of 16 December 2026. Variable",
       "min": 10000,
       "min_note": "No interest on the first 10,000€",
       "max": null,
@@ -724,7 +724,7 @@
       ],
       "by_country": {
         "PL": {
-          "rate_note": "Benchmark minus 0.5%, as of 1 November 2026. Variable. On złoty balances IBKR pays nothing on the first 400,000 PLN and 1.904% above that"
+          "rate_note": "Benchmark minus 0.5%, as of 16 December 2026. Variable. On złoty balances IBKR pays nothing on the first 400,000 PLN and 1.519% above that"
         }
       }
     },
@@ -794,14 +794,14 @@
       "kind": "bank",
       "product": "Term deposit",
       "type": "fixed",
-      "rate": 2.8,
+      "rate": 4.25,
       "terms": {
         "3": 2.0,
         "6": 2.5,
-        "12": 2.7,
+        "12": 4.25,
         "24": 2.8
       },
-      "rate_note": "Rate fixed for the term",
+      "rate_note": "Rate fixed for the term. 4.25% is the 12-month Christmas deposit, with no end date published. Checked on 16 December 2026",
       "min": 500,
       "max": null,
       "protection": "dgs",
@@ -850,7 +850,7 @@
       "kind": "marketplace",
       "product": "Deposit marketplace",
       "type": "fixed",
-      "rate": 4.15,
+      "rate": 4.05,
       "rate_note": "Top rate on the German platform, at 120 months, as of December 2026. Varies by market and partner bank",
       "min": 0,
       "max": null,
@@ -941,12 +941,12 @@
       "kind": "bank",
       "product": "Festgeld",
       "type": "fixed",
-      "rate": 3.6,
+      "rate": 3.7,
       "terms": {
-        "3": 3.1,
-        "6": 3.25,
-        "12": 3.55,
-        "24": 3.6
+        "3": 3.2,
+        "6": 3.4,
+        "12": 3.65,
+        "24": 3.7
       },
       "rate_note": "Rate fixed for the term",
       "min": 1000,
@@ -971,13 +971,13 @@
       "kind": "bank",
       "product": "Fixed-term savings account",
       "type": "fixed",
-      "rate": 3.7,
+      "rate": 3.24,
       "terms": {
-        "3": 3.3,
-        "6": 3.4,
+        "3": 3.0,
+        "6": 3.05,
         "9": 2.54,
-        "12": 3.57,
-        "18": 3.7,
+        "12": 3.07,
+        "18": 3.2,
         "24": 3.15,
         "36": 3.19,
         "48": 3.24
