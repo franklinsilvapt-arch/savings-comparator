@@ -545,9 +545,9 @@
       ],
       "by_country": {
         "NL": {
-          "rate": 3.5,
-          "rate_note": "2% to 3.50% depending on your plan. Standard pays 2%. Variable",
-          "source_url": "https://www.revolut.com/en-NL/instant-access-savings/"
+          "rate": 2.75,
+          "rate_note": "2.50% to 2.75% depending on your plan: 2.50% on Standard and Plus up to €2,500 (1.25% above), on Premium up to €5,000 (1.50% above) and on Metal, 2.75% on Ultra up to €100,000. New customers get a boosted rate on up to €25,000 for 6 months. Revolut's product page says 2% on the first €2,500 after the boost, its pre-contractual sheet says 2.50%. Checked on 21 December 2026. Variable",
+          "source_url": "https://www.revolut.com/en-NL/legal/pre-contractual-information-instant-access-savings-account/"
         },
         "PL": {
           "rate": 2.7,
@@ -599,8 +599,8 @@
       "kind": "broker",
       "product": "Savings Vaults",
       "type": "mmf",
-      "rate": 2.53,
-      "rate_note": "APY, tracks the ECB overnight rate, as of 1 December 2026. Variable",
+      "rate": 2.54,
+      "rate_note": "APY, tracks the ECB overnight rate, as of 21 December 2026. Variable",
       "min": 1,
       "max": null,
       "protection": "investor",
