@@ -76,3 +76,11 @@ Trade Republic, Trading 212 (taxa), N26 (taxas), Wise (cópia de outubro), Light
 - `bluor-fixed`: entram IS, LI e NO. Nota nova com a retenção letã de 25.5% para não residentes (https://bluorbank.lv/storage/dokumenti/visparejie-dokumenti/1-visparejie-dokumenti/en-wht-instrukcija-2025.pdf).
 - Traduções NL e PL atualizadas.
 - Webflow, só staging: resumo e notas da Alemanha, descrição SEO da Alemanha (15), da Áustria (14) e da Polónia em inglês (10).
+
+---
+
+# 21 December, approved by Franklin
+
+`apply-auto-3.py`:
+- Revolut Netherlands: 3.50% to 2.75%. Revolut's pre-contractual sheet in force since 15 October 2026 gives 2.50% to 2.75% by plan. The product page says 2% on the first €2,500 after a 6-month boost for new customers. The note says so. The Netherlands summary does not change, because Revolut is not in its top 3.
+- Lightyear Savings Vaults: 2.53% to 2.54% (lightyear.com/en-eu/vaults). The NL and PL notes now say 21 December 2026.
