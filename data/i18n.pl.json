@@ -122,7 +122,7 @@
   },
   "trading212-cy": {
    "product": "Odsetki od środków (Trading 212 Markets Ltd)",
-   "rate_note": "AER, podąża za stopą depozytową EBC",
+   "rate_note": "AER, podąża za stopą depozytową EBC. Sprawdzono 23 grudnia 2026",
    "paid": "Naliczane i wypłacane codziennie",
    "countries_source": "oficjalna lista według podmiotu prawnego",
    "protection_scheme": "cypryjski ICF",
@@ -132,7 +132,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "2,25% od środków w złotych (PLN), według strony z oprocentowaniem Trading 212 z 16 grudnia 2026. Od euro stawka wynosi 2,50%, zgodnie ze stopą depozytową EBC. Zmienne"
+     "rate_note": "2,25% od środków w złotych (PLN), według strony z opłatami Trading 212 z 23 grudnia 2026. Od euro stawka wynosi 2,75%, zgodnie ze stopą depozytową EBC. Zmienne"
     }
    }
   },

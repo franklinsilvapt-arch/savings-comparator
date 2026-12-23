@@ -123,7 +123,7 @@
   },
   "trading212-cy": {
    "product": "Rente op je saldo (Trading 212 Markets Ltd)",
-   "rate_note": "AER, volgt de depositorente van de ECB",
+   "rate_note": "AER, volgt de depositorente van de ECB. Gecontroleerd op 23 december 2026",
    "paid": "Dagelijks opgebouwd en uitbetaald",
    "countries_source": "officiële lijst per juridische entiteit",
    "protection_scheme": "Cypriotisch ICF",
@@ -133,7 +133,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "2,25% over geld in zloty (PLN), volgens de rentepagina van Trading 212 op 16 december 2026. Op euro is de rente 2,50%, in lijn met de depositorente van de ECB. Variabel"
+     "rate_note": "2,25% over geld in zloty (PLN), volgens de tarievenpagina van Trading 212 op 23 december 2026. Op euro is de rente 2,75%, in lijn met de depositorente van de ECB. Variabel"
     }
    }
   },
