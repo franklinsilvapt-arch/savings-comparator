@@ -254,8 +254,8 @@
       "kind": "broker",
       "product": "Interest on cash (Trading 212 Markets Ltd)",
       "type": "instant",
-      "rate": 2.5,
-      "rate_note": "AER, tracks the ECB deposit rate",
+      "rate": 2.75,
+      "rate_note": "AER, tracks the ECB deposit rate. Checked on 23 December 2026",
       "min": 0,
       "max": null,
       "protection": "investor",
@@ -289,7 +289,7 @@
       "by_country": {
         "PL": {
           "rate": 2.25,
-          "rate_note": "2.25% on cash in złoty (PLN), as shown on Trading 212's interest page on 16 December 2026. On euros the rate is 2.50%, in line with the ECB deposit rate. Variable"
+          "rate_note": "2.25% on cash in złoty (PLN), as shown on Trading 212's fees page on 23 December 2026. On euros the rate is 2.75%, in line with the ECB deposit rate. Variable"
         }
       }
     },
