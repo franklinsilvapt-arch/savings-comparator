@@ -26,8 +26,8 @@
  "accounts": {
   "trade-republic": {
    "product": "Rente op je saldo",
-   "rate_note": "4,00% voor nieuwe klanten in 15 landen tot 1 maart 2027, tot 20.000€. Standaard 2,50%. In Duitsland 5,00% voor nieuwe klanten tot 1 februari 2027. Geen actie voor nieuwe klanten in Frankrijk. Gecontroleerd op 13 november 2026, Duitsland op 16 december 2026. Variabel",
-   "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%, zonder plafond",
+   "rate_note": "4,00% voor nieuwe klanten in 15 landen tot 1 maart 2027, tot 20.000€. Standaard 2,75%. In Duitsland 5,00% voor nieuwe klanten tot 1 februari 2027. Geen actie voor nieuwe klanten in Frankrijk. Gecontroleerd op 23 december 2026. Variabel",
+   "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%, zonder plafond",
    "paid": "Dagelijks opgebouwd, maandelijks uitbetaald",
    "countries_source": "officiële lijst",
    "protection_scheme": "Duitsland",
@@ -37,75 +37,75 @@
    ],
    "by_country": {
     "AT": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "BE": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "ES": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "FI": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "IE": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "IT": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "NL": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "PT": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "SI": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 12 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "EE": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 13 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "GR": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 13 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "LT": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 13 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "LU": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 13 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "LV": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 13 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "SK": {
-     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 13 november 2026. Variabel",
-     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "4,00% voor nieuwe klanten tot 1 maart 2027, tot 20.000€. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "4,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "DE": {
-     "rate_note": "5,00% voor nieuwe klanten tot 1 februari 2027, tot 20.000€, zodra je de rente in de app activeert. Bestaande klanten en saldo boven het plafond krijgen 2,50% (depositorente van de ECB). Gecontroleerd op 16 december 2026. Variabel",
-     "max_note": "5,00% geldt tot 20.000€. Daarboven krijg je 2,50%"
+     "rate_note": "5,00% voor nieuwe klanten tot 1 februari 2027, tot 20.000€, zodra je de rente in de app activeert. Bestaande klanten en saldo boven het plafond krijgen 2,75% (depositorente van de ECB). Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "5,00% geldt tot 20.000€. Daarboven krijg je 2,75%"
     },
     "FR": {
-     "rate_note": "2,50% (depositorente van de ECB) over je hele saldo, zonder plafond en zonder actie voor nieuwe klanten. Gecontroleerd op 13 november 2026. Variabel"
+     "rate_note": "2,75% (depositorente van de ECB) over je hele saldo, zonder plafond en zonder actie voor nieuwe klanten. Gecontroleerd op 23 december 2026. Variabel"
     },
     "PL": {
-     "rate_note": "6% over geld in zloty (PLN), tot 200.000 PLN. Gecontroleerd op 21 oktober 2026. Variabel",
-     "max_note": "200.000 PLN, ongeveer 45.700€ tegen de ECB-referentiekoers van half oktober 2026"
+     "rate_note": "6% voor nieuwe klanten over geld in zloty (PLN), tot 100.000 PLN, tot 1 april 2027. Gecontroleerd op 23 december 2026. Variabel",
+     "max_note": "6% geldt tot 100.000 PLN, ongeveer 22.850€ tegen de referentiekoers van de ECB van half oktober 2026"
     }
    }
   },
@@ -207,11 +207,23 @@
     "De Flexible Accounts van Revolut zijn een ander product: een geldmarktfonds zonder depositogarantie."
    ],
    "by_country": {
+    "FR": {
+     "rate_note": "Tot 3,00% bij Ultra en tot 2,25% bij Standard, over een saldo tot 500€. Nieuwe klanten die binnen 30 dagen na hun aanmelding bij Revolut de spaarrekening openen, kunnen 5,25% krijgen tot 25.000€, maximaal 4 maanden. Gecontroleerd op 23 december 2026. Variabel",
+     "protection_scheme": "Frankrijk",
+     "notes": [
+      "Gedekt door het Franse depositogarantiefonds (FGDR), tot 100.000€.",
+      "De rente hangt af van je abonnement en van je saldo.",
+      "De Flexible Accounts van Revolut zijn een ander product: een geldmarktfonds zonder depositogarantie."
+     ]
+    },
+    "IE": {
+     "rate_note": "2,50% tot 3,00%, afhankelijk van je abonnement, 3,00% bij Ultra. Standard en Plus krijgen 2,50% over de eerste 2.500€. Gecontroleerd op 23 december 2026. Variabel"
+    },
     "NL": {
-     "rate_note": "Tot 2,50%, afhankelijk van je abonnement. Na afloop van de verhoogde rente krijgen Standard, Plus en Premium 2% over de eerste 2.500€. Variabel"
+     "rate_note": "2,50% tot 2,75%, afhankelijk van je abonnement: 2,50% bij Standard en Plus tot 2.500€ (1,25% daarboven), bij Premium tot 5.000€ (1,50% daarboven) en bij Metal, 2,75% bij Ultra tot 100.000€. Nieuwe klanten krijgen 6 maanden een verhoogde rente tot 25.000€. De productpagina van Revolut noemt daarna 2% over de eerste 2.500€, het precontractuele document 2,50%. Gecontroleerd op 21 december 2026. Variabel"
     },
     "PL": {
-     "rate_note": "Tot 2,25% op euro's en tot 3,25% op zloty (PLN), afhankelijk van je abonnement. Variabel"
+     "rate_note": "Tot 2,70% op euro's en tot 5% op zloty (PLN), beide met het Ultra-abonnement. Gecontroleerd op 1 december 2026. Variabel"
     }
    }
   },
@@ -249,7 +261,7 @@
   },
   "ibkr-cash": {
    "product": "Rente op je saldo (IBKR Pro)",
-   "rate_note": "Benchmark min 0,5%, stand op 16 december 2026. Variabel",
+   "rate_note": "Benchmark min 0,5%, stand op 21 december 2026. Variabel",
    "min_note": "Geen rente over de eerste 10.000€",
    "paid": "Dagelijks opgebouwd, maandelijks uitbetaald",
    "countries_source": "officiële lijst van beschikbare landen",
@@ -260,7 +272,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "Benchmark min 0,5%, stand op 16 december 2026. Variabel. Op zloty betaalt IBKR niets over de eerste 400.000 PLN en 1,519% daarboven"
+     "rate_note": "Benchmark min 0,5%, stand op 21 december 2026. Variabel. Op zloty betaalt IBKR niets over de eerste 400.000 PLN en 1,853% daarboven"
     }
    }
   },
@@ -299,7 +311,7 @@
   },
   "bux-cash": {
    "product": "Rente op je saldo",
-   "rate_note": "2,00% bij BUX Prime en 1,75% bij BUX Plus. BUX basic betaalt niets",
+   "rate_note": "2,50% bij BUX Prime en 2,00% bij BUX Plus. BUX Basic betaalt niets. Gecontroleerd op 23 december 2026",
    "paid": "Maandelijks uitbetaald",
    "countries_source": "officiële lijst",
    "protection_scheme": "Nederland",
