@@ -435,12 +435,12 @@
       "kind": "bank",
       "product": "Term Deposits",
       "type": "fixed",
-      "rate": 2.51,
+      "rate": 3.16,
       "terms": {
         "3": 2.01,
-        "6": 2.31,
-        "12": 2.51,
-        "24": 2.51
+        "6": 2.51,
+        "12": 3.16,
+        "24": 2.71
       },
       "rate_note": "Rate guaranteed for the whole term",
       "min": 1000,

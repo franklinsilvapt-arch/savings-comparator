@@ -285,8 +285,11 @@ function visible(){
 function card(a, i){
   const open = state.open === a.id;
   const termKeys = a.terms ? Object.keys(a.terms).map(Number).sort((p,q)=>p-q) : [];
+  /* O prazo ao lado da taxa é o da taxa em destaque, que pode não ser o mais longo (ex.: bunq, 12 meses).
+     Se a taxa em destaque não estiver nos prazos (ex.: Openbank ES), mostra o mais longo. */
+  const rateTerms = termKeys.filter(m => a.terms[m] === a.rate);
   const termLabel = a.type === "fixed"
-    ? (termKeys.length ? months(termKeys[termKeys.length-1]) : T.typeFixed)
+    ? (termKeys.length ? months((rateTerms.length ? rateTerms : termKeys).slice(-1)[0]) : T.typeFixed)
     : T.noLock;
 
   let detail = "";
