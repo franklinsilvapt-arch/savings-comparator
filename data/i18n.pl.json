@@ -25,8 +25,8 @@
  "accounts": {
   "trade-republic": {
    "product": "Odsetki od środków",
-   "rate_note": "4,00% dla nowych klientów w 15 krajach do 1 marca 2027, do 20 000 €. Standardowo 2,50%. W Niemczech 5,00% dla nowych klientów do 1 lutego 2027. Bez promocji dla nowych klientów we Francji. Sprawdzono 13 listopada 2026, Niemcy 16 grudnia 2026. Zmienne",
-   "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%, bez limitu",
+   "rate_note": "4,00% dla nowych klientów w 15 krajach do 1 marca 2027, do 20 000 €. Standardowo 2,75%. W Niemczech 5,00% dla nowych klientów do 1 lutego 2027. Bez promocji dla nowych klientów we Francji. Sprawdzono 23 grudnia 2026. Zmienne",
+   "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%, bez limitu",
    "paid": "Naliczane codziennie, wypłacane co miesiąc",
    "countries_source": "oficjalna lista",
    "protection_scheme": "Niemcy",
@@ -36,75 +36,75 @@
    ],
    "by_country": {
     "AT": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "BE": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "ES": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "FI": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "IE": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "IT": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "NL": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "PT": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "SI": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 12 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "EE": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 13 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "GR": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 13 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "LT": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 13 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "LU": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 13 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "LV": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 13 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "SK": {
-     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 13 listopada 2026. Zmienne",
-     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "4,00% dla nowych klientów do 1 marca 2027, do 20 000 €. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "4,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "DE": {
-     "rate_note": "5,00% dla nowych klientów do 1 lutego 2027, do 20 000 €, po włączeniu odsetek w aplikacji. Obecni klienci i nadwyżka ponad limit: 2,50% (stopa depozytowa EBC). Sprawdzono 16 grudnia 2026. Zmienne",
-     "max_note": "5,00% do 20 000 €. Powyżej tej kwoty 2,50%"
+     "rate_note": "5,00% dla nowych klientów do 1 lutego 2027, do 20 000 €, po włączeniu odsetek w aplikacji. Obecni klienci i nadwyżka ponad limit: 2,75% (stopa depozytowa EBC). Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "5,00% do 20 000 €. Powyżej tej kwoty 2,75%"
     },
     "FR": {
-     "rate_note": "2,50% (stopa depozytowa EBC) od całego salda, bez limitu i bez promocji dla nowych klientów. Sprawdzono 13 listopada 2026. Zmienne"
+     "rate_note": "2,75% (stopa depozytowa EBC) od całego salda, bez limitu i bez promocji dla nowych klientów. Sprawdzono 23 grudnia 2026. Zmienne"
     },
     "PL": {
-     "rate_note": "6% od środków w złotych (PLN), do 200 000 zł. Sprawdzono 21 października 2026. Zmienne",
-     "max_note": "200 000 zł, czyli około 45 700 € po kursie referencyjnym EBC z połowy października 2026"
+     "rate_note": "6% od środków w złotych (PLN) dla nowych klientów, do 100 000 zł, do 1 kwietnia 2027. Sprawdzono 23 grudnia 2026. Zmienne",
+     "max_note": "6% do 100 000 zł, czyli około 22 850 € po kursie referencyjnym EBC z połowy października 2026"
     }
    }
   },
@@ -206,11 +206,23 @@
     "Flexible Accounts w Revolut to inny produkt: fundusz rynku pieniężnego bez gwarancji depozytów."
    ],
    "by_country": {
+    "FR": {
+     "rate_note": "Do 3,00% w planie Ultra i do 2,25% w Standard, od salda do 500 €. Nowi klienci, którzy otworzą konto oszczędnościowe w ciągu 30 dni od założenia konta w Revolut, mogą dostać 5,25% do 25 000 €, maksymalnie przez 4 miesiące. Sprawdzono 23 grudnia 2026. Zmienne",
+     "protection_scheme": "Francja",
+     "notes": [
+      "Objęte francuskim funduszem gwarantowania depozytów (FGDR), do 100 000 €.",
+      "Oprocentowanie zależy od planu i od salda.",
+      "Flexible Accounts w Revolut to inny produkt: fundusz rynku pieniężnego bez gwarancji depozytów."
+     ]
+    },
+    "IE": {
+     "rate_note": "Od 2,50% do 3,00% w zależności od planu, 3,00% w Ultra. Plany Standard i Plus dostają 2,50% od pierwszych 2500 €. Sprawdzono 23 grudnia 2026. Zmienne"
+    },
     "NL": {
-     "rate_note": "Do 2,50% w zależności od planu. Po zakończeniu stawki promocyjnej plany Standard, Plus i Premium dostają 2% od pierwszych 2500 €. Zmienne"
+     "rate_note": "Od 2,50% do 2,75% w zależności od planu: 2,50% w Standard i Plus do 2500 € (powyżej 1,25%), w Premium do 5000 € (powyżej 1,50%) i w Metal, 2,75% w Ultra do 100 000 €. Nowi klienci dostają przez 6 miesięcy wyższą stawkę do 25 000 €. Strona produktu Revolut podaje potem 2% od pierwszych 2500 €, a dokument przedkontraktowy 2,50%. Sprawdzono 21 grudnia 2026. Zmienne"
     },
     "PL": {
-     "rate_note": "Do 2,25% w euro i do 3,25% w złotych (PLN), w zależności od planu. Zmienne"
+     "rate_note": "Do 2,70% w euro i do 5% w złotych (PLN), w obu przypadkach w planie Ultra. Polska strona Revolut podaje też w nagłówku do 3,25%, bez wskazania waluty. Sprawdzono 1 grudnia 2026. Zmienne"
     }
    }
   },
@@ -248,7 +260,7 @@
   },
   "ibkr-cash": {
    "product": "Odsetki od środków (IBKR Pro)",
-   "rate_note": "Stopa referencyjna minus 0,5%, stan na 16 grudnia 2026. Zmienne",
+   "rate_note": "Stopa referencyjna minus 0,5%, stan na 21 grudnia 2026. Zmienne",
    "min_note": "Brak odsetek od pierwszych 10 000 €",
    "paid": "Naliczane codziennie, wypłacane co miesiąc",
    "countries_source": "oficjalna lista dostępnych krajów",
@@ -259,7 +271,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "Stopa referencyjna minus 0,5%, stan na 16 grudnia 2026. Zmienne. Od środków w złotych IBKR nie płaci nic do 400 000 zł, a powyżej tej kwoty 1,519%"
+     "rate_note": "Stopa referencyjna minus 0,5%, stan na 21 grudnia 2026. Zmienne. Od środków w złotych IBKR nie płaci nic do 400 000 zł, a powyżej tej kwoty 1,853%"
     }
    }
   },
@@ -298,7 +310,7 @@
   },
   "bux-cash": {
    "product": "Odsetki od środków",
-   "rate_note": "2,00% w BUX Prime i 1,75% w BUX Plus. Podstawowy BUX nie płaci odsetek",
+   "rate_note": "2,50% w BUX Prime i 2,00% w BUX Plus. Plan Basic nie płaci odsetek. Sprawdzono 23 grudnia 2026",
    "paid": "Wypłacane co miesiąc",
    "countries_source": "oficjalna lista",
    "protection_scheme": "Holandia",
