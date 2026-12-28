@@ -105,7 +105,7 @@
   }
   function skelet() {
     var css = document.createElement("style");
-    css.textContent = "#lfc-ouro-hero .pr-ico1{background:" + (prata ? "#697386" : "#202432") + ";color:#fff}#lfc-ouro-hero .pr-ico2{background:" + (prata ? "#EEF1F5" : "#E9ECF1") + ";color:#3A4454}.graph-image-export .pr-dot{background:" + kleur() + "}";
+    css.textContent = "#lfc-ouro .lfc-ouro-seg-btn{height:auto;min-height:38px;line-height:1.25;padding-top:6px;padding-bottom:6px}#lfc-ouro-hero .pr-ico1{background:" + (prata ? "#697386" : "#202432") + ";color:#fff}#lfc-ouro-hero .pr-ico2{background:" + (prata ? "#EEF1F5" : "#E9ECF1") + ";color:#3A4454}.graph-image-export .pr-dot{background:" + kleur() + "}";
     document.head.appendChild(css);
     var ic = prata ? I_BAAR : I_DRUP;
     $("lfc-ouro-hero").innerHTML = '<div class="lfc-ouro-cards">' + kaart(C.c1, 1, ic) + kaart(C.c2, 2, ic) + '</div><p class="lfc-ouro-headline" id="pr-zin">' + T.laden + '...</p><div class="lfc-ouro-status"><span class="lfc-ouro-dot is-off" id="pr-dot"></span><span class="lfc-ouro-status-text">' + T.bij + ': <span id="pr-data">-</span></span><span class="lfc-ouro-status-sep">·</span><span class="lfc-ouro-status-text is-muted" id="pr-bron">' + T.laden + '</span></div><div class="lfc-ouro-fonte">' + C.bron + "</div>";
@@ -194,7 +194,7 @@
       else if (q("[download-table-image-button]")) { paneel(true); capture("#lfc-ouro-tabela-panel", C.file + "-tabel.png"); }
       else if ((b = q("[share-url]"))) {
         navigator.clipboard.writeText(location.origin + location.pathname).then(function () {
-          var ci = b.querySelector("[copied-icon]"), si = b.querySelector("[share-icon]"), ct = b.querySelector("[copied-text]"), was = ct ? ct.textContent : "";
+          var ci = b.querySelector("[copied-icon]"), si = b.querySelector("[share-icon]"), ct = b.querySelector("[copied-text]") || b.querySelector(".text-weight-medium"), was = ct ? ct.textContent : "";
           if (was === T.kop) return;
           if (ci) ci.style.display = "block"; if (si) si.style.display = "none"; if (ct) ct.textContent = T.kop;
           setTimeout(function () { if (ci) ci.style.display = "none"; if (si) si.style.display = "block"; if (ct) ct.textContent = was; }, 2000);
