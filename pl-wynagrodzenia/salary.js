@@ -1,5 +1,31 @@
 /* Kalkulator wynagrodzeń 2027 i 2026 (Polska) - eupersonalfinance.eu, tylko PL.
    Umowa o pracę, zlecenie i o dzieło. Brutto na netto i netto na brutto, rozbicie miesiąc po miesiącu. */
+/* Pole "Rok": kopia listy "Rodzaj umowy", wstawiona na początku formularza.
+   Skrypt musi być PO formularzu i bez defer, żeby pole istniało, zanim Finsweet i Webflow zbudują listy. */
+(function () {
+  'use strict';
+  var LATA = ['2027', '2026'];
+  var form = document.getElementById('calc-wyn'), src = form && form.querySelector('select[data-type="wyn-umowa"]');
+  if (!src || form.querySelector('[data-type="wyn-rok"]')) return;
+  var w = src.closest('.form_field-wrapper').cloneNode(true), s = w.querySelector('select'), nav = s.parentNode;
+  w.querySelector('.form_label').textContent = 'Rok';
+  w.querySelector('.help-text_wrapper .text-weight-medium > div').textContent = 'Wybierz, według zasad z którego roku chcesz policzyć wynagrodzenie.';
+  s.id = s.name = 'wyn-rok'; s.setAttribute('data-name', 'wyn-rok'); s.setAttribute('data-type', 'wyn-rok');
+  s.innerHTML = LATA.map(function (y, i) { return '<option value="' + y + '"' + (i ? '' : ' selected') + '>' + y + '</option>'; }).join('');
+  nav.querySelectorAll('a').forEach(function (a) { a.remove(); });
+  LATA.forEach(function (y, i) {
+    var a = document.createElement('a');
+    a.href = '#'; a.className = 'dropdown-calculadora w-dropdown-link' + (i ? '' : ' w--current');
+    a.setAttribute('role', 'option'); a.setAttribute('aria-selected', i ? 'false' : 'true'); a.textContent = y;
+    nav.appendChild(a);
+  });
+  w.querySelector('.dropdown-toggle > div').textContent = LATA[0];
+  w.querySelector('.dropdown-general-calculadora').style.zIndex = 13;
+  var first = form.querySelector('.form_field-wrapper'), sp = document.createElement('div');
+  sp.className = 'spacer-1-5';
+  form.insertBefore(w, first); form.insertBefore(sp, first);
+})();
+
 (function () {
   'use strict';
   var PLW = (function () {
