@@ -9,7 +9,7 @@
   if (!src || form.querySelector('[data-type="wyn-rok"]')) return;
   var w = src.closest('.form_field-wrapper').cloneNode(true), s = w.querySelector('select'), nav = s.parentNode;
   w.querySelector('.form_label').textContent = 'Rok';
-  w.querySelector('.help-text_wrapper .text-weight-medium > div').textContent = 'Wybierz, według zasad z którego roku chcesz policzyć wynagrodzenie.';
+  w.querySelector('.help-text_wrapper .text-weight-medium > div').textContent = 'Wybierz rok, którego zasady mają obowiązywać w obliczeniach.';
   s.id = s.name = 'wyn-rok'; s.setAttribute('data-name', 'wyn-rok'); s.setAttribute('data-type', 'wyn-rok');
   s.innerHTML = LATA.map(function (y, i) { return '<option value="' + y + '"' + (i ? '' : ' selected') + '>' + y + '</option>'; }).join('');
   nav.querySelectorAll('a').forEach(function (a) { a.remove(); });
@@ -258,7 +258,7 @@
     if (sum) {
       var t = 'Na ' + UMOWA[o.umowa] + ' z <strong>' + fmtMoney(brutto) + ' brutto</strong> dostajesz <strong>' + fmtMoney(x.netto) + ' na rękę</strong>' + (notes.length && (prog > -1 || lim > -1 || ulga > 0) ? ' w styczniu' : ' co miesiąc') + '. ';
       t += 'W całym roku to <strong>' + fmtMoney(res.suma.netto) + '</strong> netto.';
-      if (x.pracodawca > 0) t += ' Pracodawcę kosztujesz <strong>' + fmtMoney(x.koszt) + '</strong> miesięcznie.';
+      if (x.pracodawca > 0) t += ' Całkowity koszt pracodawcy to <strong>' + fmtMoney(x.koszt) + '</strong> miesięcznie.';
       sum.innerHTML = t;
     }
     setText('wyn-info', info());
