@@ -1,12 +1,47 @@
-/* Kalkulator wynagrodzeń 2026 (Polska) - eupersonalfinance.eu, tylko PL.
+/* Kalkulator wynagrodzeń 2027 i 2026 (Polska) - eupersonalfinance.eu, tylko PL.
    Umowa o pracę, zlecenie i o dzieło. Brutto na netto i netto na brutto, rozbicie miesiąc po miesiącu. */
+/* Pole "Rok": kopia listy "Rodzaj umowy", wstawiona na początku formularza.
+   Skrypt musi być PO formularzu i bez defer, żeby pole istniało, zanim Finsweet i Webflow zbudują listy. */
+(function () {
+  'use strict';
+  var LATA = ['2027', '2026'];
+  var form = document.getElementById('calc-wyn'), src = form && form.querySelector('select[data-type="wyn-umowa"]');
+  if (!src || form.querySelector('[data-type="wyn-rok"]')) return;
+  var w = src.closest('.form_field-wrapper').cloneNode(true), s = w.querySelector('select'), nav = s.parentNode;
+  w.querySelector('.form_label').textContent = 'Rok';
+  w.querySelector('.help-text_wrapper .text-weight-medium > div').textContent = 'Wybierz, według zasad z którego roku chcesz policzyć wynagrodzenie.';
+  s.id = s.name = 'wyn-rok'; s.setAttribute('data-name', 'wyn-rok'); s.setAttribute('data-type', 'wyn-rok');
+  s.innerHTML = LATA.map(function (y, i) { return '<option value="' + y + '"' + (i ? '' : ' selected') + '>' + y + '</option>'; }).join('');
+  nav.querySelectorAll('a').forEach(function (a) { a.remove(); });
+  LATA.forEach(function (y, i) {
+    var a = document.createElement('a');
+    a.href = '#'; a.className = 'dropdown-calculadora w-dropdown-link' + (i ? '' : ' w--current');
+    a.setAttribute('role', 'option'); a.setAttribute('aria-selected', i ? 'false' : 'true'); a.textContent = y;
+    nav.appendChild(a);
+  });
+  w.querySelector('.dropdown-toggle > div').textContent = LATA[0];
+  w.querySelector('.dropdown-general-calculadora').style.zIndex = 13;
+  var first = form.querySelector('.form_field-wrapper'), sp = document.createElement('div');
+  sp.className = 'spacer-1-5';
+  form.insertBefore(w, first); form.insertBefore(sp, first);
+})();
+
 (function () {
   'use strict';
   var PLW = (function () {
+  /* Kwoty, które zmieniają się co roku. Skala PIT (12% / 32%, próg 120 000 zł) w 2027 bez zmian. */
+  var LATA = {
+    2027: {
+      limit30: 300990,    /* M.P. 2026 poz. 1098 */
+      minWage: 4950       /* rozporządzenie RM z 14.09.2026, Dz.U. 2026 poz. 1213 */
+    },
+    2026: {
+      limit30: 282600,    /* obwieszczenie MRPiPS z 19.11.2025, M.P. 2025 poz. 1206 */
+      minWage: 4806       /* rozporządzenie RM, Dz.U. 2025 poz. 1242 */
+    }
+  };
   var R = {
-    rok: 2026,
-    limit30: 282600,      /* obwieszczenie MRPiPS z 19.11.2025, M.P. 2025 poz. 1206 */
-    minWage: 4806,        /* rozporządzenie RM, Dz.U. 2025 poz. 1242 */
+    rok: 2027, limit30: LATA[2027].limit30, minWage: LATA[2027].minWage,
     prog: 120000,         /* art. 27 ust. 1 ustawy o PIT */
     zmniejszenie: 300,    /* 3 600 zł rocznie / 12 */
     kup: 250, kupPodw: 300,
@@ -16,6 +51,10 @@
     renPrac: 0.065, wyp: 0.0167, fp: 0.0245, fgsp: 0.001,
     ppkPrac: 0.02, ppkPracod: 0.015
   };
+  function ustawRok(y) {
+    y = LATA[y] ? +y : 2027;
+    R.rok = y; R.limit30 = LATA[y].limit30; R.minWage = LATA[y].minWage;
+  }
   function r2(x) { return Math.round((x + 1e-9) * 100) / 100; }
   function r0(x) { return Math.round(x + 1e-9); }
 
@@ -100,7 +139,7 @@
     return (exact !== null ? exact : (best !== null ? best : g0)) / 100;
   }
 
-  return { R: R, rok: rok, bruttoZNetto: bruttoZNetto };
+  return { R: R, ustawRok: ustawRok, rok: rok, bruttoZNetto: bruttoZNetto };
 })();
 
   /* ── Formatowanie ── */
@@ -133,6 +172,7 @@
 
   /* ── Pokazuj tylko opcje pasujące do rodzaju umowy ── */
   function syncOptions() {
+    PLW.ustawRok(selVal('wyn-rok', '2027')); setText('wyn-info', info());
     var u = selVal('wyn-umowa', 'praca');
     document.querySelectorAll('[data-umowa]').forEach(function (w) {
       w.classList.toggle('is-visible', (' ' + w.getAttribute('data-umowa') + ' ').indexOf(' ' + u + ' ') > -1);
@@ -161,6 +201,7 @@
   function row(id, v, show) { var r = $(id); if (!r) return; r.style.display = show ? '' : 'none'; var val = r.querySelector('.lfc-dp-row-val'); if (val) val.textContent = v; }
 
   function run(scroll) {
+    PLW.ustawRok(selVal('wyn-rok', '2027'));
     var kw = parseKwota();
     if (!(kw > 0)) { setText('wyn-info', 'Wpisz kwotę większą od zera.'); return; }
     var o = options(), kier = selVal('wyn-kierunek', 'brutto');
@@ -209,7 +250,7 @@
     if (ulga > 0) notes.push('Od ' + MIES_DOP[ulga] + ' przekraczasz limit ulgi dla młodych (' + fmt0(R.mlodzi) + ' w roku) i zaczynasz płacić PIT.');
     if (prog > -1) notes.push('Od ' + MIES_DOP[prog] + ' Twój dochód od początku roku przekracza ' + fmt0(R.prog) + ', więc część pensji jest opodatkowana stawką 32% i netto spada.');
     if (lim > -1) notes.push('Od ' + MIES_DOP[lim] + ' przekraczasz limit ' + fmt0(R.limit30) + ' (30-krotność) i przestajesz płacić składkę emerytalną i rentową, więc netto rośnie.');
-    if (o.umowa === 'praca' && brutto < R.minWage) notes.push('Na pełnym etacie pensja nie może być niższa niż płaca minimalna: ' + fmt0(R.minWage) + ' brutto w 2026 roku.');
+    if (o.umowa === 'praca' && brutto < R.minWage) notes.push('Na pełnym etacie pensja nie może być niższa niż płaca minimalna: ' + fmt0(R.minWage) + ' brutto w ' + R.rok + ' roku.');
     var nt = $('wyn-notes'); if (nt) { nt.textContent = notes.join(' '); nt.style.display = notes.length ? '' : 'none'; }
 
     /* Podsumowanie */
@@ -257,7 +298,7 @@
     }); });
   }
 
-  function info() { var R = PLW.R; return 'Zasady na ' + R.rok + ' rok: płaca minimalna ' + fmt0(R.minWage) + ', próg podatkowy ' + fmt0(R.prog) + ', limit składek ' + fmt0(R.limit30) + '. Sprawdzono 19.10.2026.'; }
+  function info() { var R = PLW.R; return 'Zasady na ' + R.rok + ' rok: płaca minimalna ' + fmt0(R.minWage) + ', próg podatkowy ' + fmt0(R.prog) + ', limit składek ' + fmt0(R.limit30) + '. Sprawdzono 28.12.2026.'; }
 
   /* ── Zdarzenia ── */
   document.addEventListener('click', function (e) {
@@ -276,7 +317,7 @@
     e.preventDefault(); e.stopPropagation();
     var p = new URLSearchParams(), el = document.querySelector('[data-type="wyn-kwota"]');
     if (el) p.set('kwota', el.value);
-    p.set('kier', selVal('wyn-kierunek', 'brutto')); p.set('umowa', selVal('wyn-umowa', 'praca'));
+    p.set('rok', selVal('wyn-rok', '2027')); p.set('kier', selVal('wyn-kierunek', 'brutto')); p.set('umowa', selVal('wyn-umowa', 'praca'));
     Object.keys(FLAGS).forEach(function (k) { p.set(k, isOn(FLAGS[k]) ? '1' : '0'); });
     var si = b.querySelector('[share-icon]'), ci = b.querySelector('[copied-icon]'), ct = b.querySelector('[copied-text]');
     navigator.clipboard.writeText(location.origin + location.pathname + '?' + p.toString()).then(function () {
@@ -307,6 +348,7 @@
   function applyUrl() {
     var q = new URLSearchParams(location.search); if (!q.has('kwota')) return;
     var el = document.querySelector('[data-type="wyn-kwota"]'); if (el) el.value = q.get('kwota');
+    if (q.has('rok')) setSelect('wyn-rok', q.get('rok'));
     if (q.has('kier')) setSelect('wyn-kierunek', q.get('kier'));
     if (q.has('umowa')) setSelect('wyn-umowa', q.get('umowa'));
     Object.keys(FLAGS).forEach(function (k) { var c = $(FLAGS[k]); if (c && q.has(k)) c.checked = q.get(k) === '1'; });
@@ -321,5 +363,6 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
-  window.__wynCalc = function (o) { return PLW.rok(o); };
+  window.__wynCalc = function (o, y) { PLW.ustawRok(y || selVal('wyn-rok', '2027')); return PLW.rok(o); };
+  window.__wynBrutto = function (n, o, y) { PLW.ustawRok(y); return PLW.bruttoZNetto(n, o); };
 })();
