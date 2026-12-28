@@ -69,7 +69,7 @@
       tk: ["Eenheid", "In dollar", "In euro"], nota: "Indicatieve waarden. Benzine en diesel kosten meer dan ruwe olie door raffinage, transport, accijns en btw. Deze pagina is alleen bedoeld als informatie en is geen beleggingsadvies."
     },
     "pl-ropa": {
-      t: PL, tipo: "oleo", file: "cena-ropy", pad: "bv", h1: "Cena ropy dziś: kurs Brent i WTI za baryłkę", geenDatum: "",
+      t: PL, tipo: "oleo", file: "cena-ropy", pad: "bv", h1: "Cena ropy dziś: cena baryłki Brent i WTI", geenDatum: "",
       c1: ["Brent", "Cena za baryłkę"], c2: ["WTI", "Cena za baryłkę"], c2sub: null,
       zin: function (x) { return "Dziś (<strong>" + x.datum + "</strong>) baryłka ropy <strong>Brent</strong> kosztuje około <strong>" + x.b + "</strong> (" + x.bl + "), a baryłka <strong>WTI</strong> <strong>" + x.w + "</strong>. W ostatnich 12 miesiącach kurs zamknięcia Brent wahał się od " + x.min + " do " + x.max + "."; },
       live: "Kontrakty terminowe, opóźnienie ok. 15 minut",
@@ -118,7 +118,6 @@
   function render() {
     var datum = lang(D.data), h1 = document.querySelector("h1"), s = reeks12();
     if (h1) { h1.textContent = C.h1; var sp = document.createElement("span"); sp.className = "lfc-ouro-h1-data"; sp.textContent = "(" + datum + ")"; h1.appendChild(sp); }
-    document.title = C.h1 + " (" + datum + ")";
     var min = s.length ? hoofd(Math.min.apply(null, s)) : "-", max = s.length ? hoofd(Math.max.apply(null, s)) : "-";
     if (prata) {
       $("pr-v1").textContent = geld(D.g); $("pr-v2").textContent = geld(D.g * 1000, 0);
