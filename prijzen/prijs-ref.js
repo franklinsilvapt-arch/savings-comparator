@@ -252,5 +252,18 @@
     });
   }
   function fout() { $("pr-zin").textContent = T.erro; $("pr-bron").textContent = ""; $("pr-uit").textContent = T.erro; }
+  /* Dados estruturados (FAQPage) feitos a partir das perguntas da página, para nunca ficarem diferentes do texto */
+  function faq() {
+    var els = [].slice.call(document.querySelectorAll("h2,h3,h4,p")), q = [];
+    els.forEach(function (e, i) {
+      var a = els[i + 1], n = e.textContent.trim();
+      if (e.tagName !== "P" && /\?$/.test(n) && a && a.tagName === "P") q.push({ "@type": "Question", name: n, acceptedAnswer: { "@type": "Answer", text: a.textContent.trim() } });
+    });
+    if (!q.length || document.querySelector('script[type="application/ld+json"][data-pr]')) return;
+    var s = document.createElement("script");
+    s.type = "application/ld+json"; s.setAttribute("data-pr", ""); s.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: q });
+    document.head.appendChild(s);
+  }
   boot();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", faq); else faq();
 })();
