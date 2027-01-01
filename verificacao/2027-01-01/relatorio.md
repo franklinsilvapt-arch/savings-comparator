@@ -58,3 +58,17 @@ Trade Republic (páginas dão erro), Trading 212 (não publica a taxa), N26 (ide
 - Scalable: depósito a 4 meses com 4.50%, só com PRIME+, até €100,000 (AT, FR, NL e ES).
 - N26: o artigo diz que novos clientes não recebem bónus. A caixa diz "Up to €35 welcome bonus".
 - Revolut: as ofertas de Espanha e Portugal (€10) acabaram a 31/12/2026.
+
+
+---
+
+# Terceira passagem: decisões do Franklin
+
+`apply-auto-2.py`: [dry run](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/53131818039) e [aplicação](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/53131838556), ambos com success.
+
+- `scalable-fixed`: entram AT, FR, IT, NL e ES com 4.50% a 4 meses, só com PRIME+ e até €100,000. Lido nas páginas /en/overnight de cada país. A Itália também tem a oferta. A Alemanha fica igual, porque a página alemã não a mostra.
+- `n26-savings`: a caixa passa a dizer que novos clientes não recebem bónus.
+- `revolut-savings`: a caixa fica igual, por decisão do Franklin.
+- Contagens: AT 15, FR 14, IT 13, NL 15, ES 15. Resumos e descrições SEO atualizados, só no staging.
+
+A coluna "Interest, 1st year" multiplica a taxa por um ano inteiro, mesmo em prazos de 4 meses ou em promoções. Falta decidir se se corrige.
