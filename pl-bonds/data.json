@@ -1,11 +1,11 @@
 {
-  "emission": "2026-12",
+  "emission": "2027-01",
   "emissionLabel": {
-    "pl": "grudzień 2026",
-    "en": "December 2026"
+    "pl": "styczeń 2027",
+    "en": "January 2027"
   },
   "source": "https://www.obligacjeskarbowe.pl/",
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "nbp": {
     "rate": 3.75,
     "since": "2026-03-05"
@@ -19,7 +19,7 @@
   },
   "bonds": {
     "OTS": {
-      "series": "OTS0327",
+      "series": "OTS0427",
       "months": 3,
       "first": 2.0,
       "margin": null,
@@ -30,7 +30,7 @@
       "ike": false
     },
     "ROR": {
-      "series": "ROR1227",
+      "series": "ROR0128",
       "months": 12,
       "first": 4.0,
       "margin": 0.0,
@@ -41,7 +41,7 @@
       "ike": true
     },
     "DOR": {
-      "series": "DOR1228",
+      "series": "DOR0129",
       "months": 24,
       "first": 4.15,
       "margin": 0.15,
@@ -52,7 +52,7 @@
       "ike": true
     },
     "TOS": {
-      "series": "TOS1229",
+      "series": "TOS0130",
       "months": 36,
       "first": 4.4,
       "margin": null,
@@ -63,7 +63,7 @@
       "ike": true
     },
     "COI": {
-      "series": "COI1230",
+      "series": "COI0131",
       "months": 48,
       "first": 4.75,
       "margin": 1.5,
@@ -74,7 +74,7 @@
       "ike": true
     },
     "EDO": {
-      "series": "EDO1236",
+      "series": "EDO0137",
       "months": 120,
       "first": 5.35,
       "margin": 2.0,
@@ -85,7 +85,7 @@
       "ike": true
     },
     "ROS": {
-      "series": "ROS1232",
+      "series": "ROS0133",
       "months": 72,
       "first": 5.0,
       "margin": 2.0,
@@ -96,7 +96,7 @@
       "ike": false
     },
     "ROD": {
-      "series": "ROD1238",
+      "series": "ROD0139",
       "months": 144,
       "first": 5.6,
       "margin": 2.5,
