@@ -20,3 +20,41 @@ BCE: facilidade de depósito a 2,75% desde 23/12/2026.
 - Revolut: as ofertas de Espanha e Portugal acabavam a 31/12/2026, segundo a ronda de 16/12. Não consegui abrir o artigo para ver se mudou.
 - N26: continua a divergência já reportada (texto "Up to €35 welcome bonus" e link `jRBRGb` contra `4aVjo0` no artigo). Não reverificado.
 - Links de afiliado não testados: PROVENANCE_REQUIRED.
+
+
+---
+
+# Segunda passagem, com o Franklin presente (11:00 a 11:25 UTC)
+
+As páginas que de manhã davam PROVENANCE_REQUIRED abriram. Muitas são cópias guardadas: a data vai indicada quando conta.
+
+## Aplicado
+
+`apply-auto.py`: [dry run](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/53130460253) e [aplicação](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/53130479419), ambos com success.
+
+| entry | from | to | source |
+|---|---|---|---|
+| scalable-instant | 2.60% | 2.85% | sites da Scalable em AT, FR, IT, NL e ES |
+| scalable-instant, Germany | 2.60% | 6.00% for new customers, up to €10,000, until 1 March 2027 | https://de.scalable.capital/zinsanpassung |
+| lightyear-vaults | 2.54% | 2.75%, Portugal 2.72% | https://lightyear.com/en-eu/vaults e /en-pt/vaults |
+| ibkr-cash | 2.19% | 2.564%, złoty 1.724% | https://www.interactivebrokers.ie/en/accounts/fees/pricing-interest-rates.php |
+| raisin | 4.05% | 4.00% at 60 and 120 months | https://www.raisin.com/de-de/festgeld/ (cópia de 31/12/2026) |
+| bigbank-de | 3.70% | 3.80%, todos os prazos sobem | https://www.bigbank.de/festgeld/ (cópia de 31/12/2026) |
+
+IBKR: a subida é maior do que a do BCE. A tabela de margem da IBKR dá a mesma taxa de referência (3,064%). Pode ser um efeito de fim de ano, convém reler a 16/01.
+
+Traduções NL e PL atualizadas. Webflow, só staging: resumos de DE, AT, NL, FR, ES, IE, FI e PL, mais as versões NL e PL. Na Alemanha corrigi também a nota que dizia que a oferta da Scalable ainda não estava no ranking.
+
+## Confirmado, sem diferenças
+
+Scalable Festgeld, bunq Term Deposits, Revolut (LT, FR, IE), MeDirect, BluOr (o depósito de 4.25% continua na página), BUX, Openbank ES e Klarna.
+
+## Continua por confirmar, bloqueia a data
+
+Trade Republic (páginas dão erro), Trading 212 (não publica a taxa), N26 (idem), Wise (fontes com 2.25% e 2.30%, temos 2.32%), Revolut NL e PL.
+
+## Por decidir
+
+- Scalable: depósito a 4 meses com 4.50%, só com PRIME+, até €100,000 (AT, FR, NL e ES).
+- N26: o artigo diz que novos clientes não recebem bónus. A caixa diz "Up to €35 welcome bonus".
+- Revolut: as ofertas de Espanha e Portugal (€10) acabaram a 31/12/2026.
