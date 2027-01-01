@@ -87,112 +87,176 @@
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-at/interest"
+          "source_url": "https://traderepublic.com/en-at/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "BE": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-be/interest"
+          "source_url": "https://traderepublic.com/en-be/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "ES": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-es/interest"
+          "source_url": "https://traderepublic.com/en-es/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "FI": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-fi/interest"
+          "source_url": "https://traderepublic.com/en-fi/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "IE": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-ie/interest"
+          "source_url": "https://traderepublic.com/en-ie/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "IT": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-it/interest"
+          "source_url": "https://traderepublic.com/en-it/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "NL": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-nl/interest"
+          "source_url": "https://traderepublic.com/en-nl/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "PT": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-pt/interest"
+          "source_url": "https://traderepublic.com/en-pt/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "SI": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-si/interest"
+          "source_url": "https://traderepublic.com/en-si/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "EE": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-ee/interest"
+          "source_url": "https://traderepublic.com/en-ee/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "GR": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-gr/interest"
+          "source_url": "https://traderepublic.com/en-gr/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "LT": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-lt/interest"
+          "source_url": "https://traderepublic.com/en-lt/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "LU": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-lu/interest"
+          "source_url": "https://traderepublic.com/en-lu/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "LV": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-lv/interest"
+          "source_url": "https://traderepublic.com/en-lv/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "SK": {
           "rate": 4.0,
           "rate_note": "4.00% for new clients until 1 March 2027, on up to 20,000€. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "max_note": "4.00% applies up to 20,000€. Cash above that earns 2.75%",
-          "source_url": "https://traderepublic.com/en-sk/interest"
+          "source_url": "https://traderepublic.com/en-sk/interest",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.75
+          }
         },
         "DE": {
           "rate": 5.0,
           "rate_note": "5.00% for new clients until 1 February 2027, on up to 20,000€, once you activate interest in the app. Existing clients and balances above the cap earn 2.75% (ECB deposit rate). Checked on 23 December 2026. Variable",
           "max": 20000,
           "source_url": "https://traderepublic.com/en-de",
-          "max_note": "5.00% applies up to 20,000€. Cash above that earns 2.75%"
+          "max_note": "5.00% applies up to 20,000€. Cash above that earns 2.75%",
+          "promo": {
+            "until": "2027-02-01",
+            "then": 2.75
+          }
         },
         "FR": {
           "rate": 2.75,
@@ -205,7 +269,11 @@
           "rate_note": "6% for new clients on cash in złoty (PLN), up to 100,000 PLN, until 1 April 2027. Checked on 23 December 2026. Variable",
           "max": 22850,
           "max_note": "6% applies up to 100,000 PLN, about 22,850€ at the ECB reference rate of mid October 2026",
-          "source_url": "https://traderepublic.com/en-pl/interest"
+          "source_url": "https://traderepublic.com/en-pl/interest",
+          "promo": {
+            "until": "2027-04-01",
+            "then": null
+          }
         }
       }
     },
@@ -328,7 +396,11 @@
           "rate_note": "6.00% for new customers since 15 December 2026, on up to 10,000€, from 1 January to 1 March 2027. Existing customers, balances above the cap and everyone after that date earn 2.85%. Checked on 1 January 2027. Variable",
           "max": 10000,
           "max_note": "6.00% applies up to 10,000€. Cash above that earns 2.85%, with no cap",
-          "source_url": "https://de.scalable.capital/zinsanpassung"
+          "source_url": "https://de.scalable.capital/zinsanpassung",
+          "promo": {
+            "until": "2027-03-01",
+            "then": 2.85
+          }
         }
       }
     },

@@ -130,7 +130,7 @@ schemePre:"",schemeMid:". Statutory limit ",perPerson:" per person, per bank",in
 less:"Less detail",seeTerms1:"See rates for other terms (",seeTerms2:")",seeFull:"See full details",
 empty1:"Nothing on our list is open to residents of ",empty2:". Try clearing a filter, or check the providers' own sites: availability changes often.",
 footLinks:'<a href="/articles/best-savings-accounts-europe">Read the full write-up on these accounts</a>, or work out the interest on a single deposit with the <a href="/term-deposit-calculator">term deposit calculator</a>.',
-foot:"Interest shown is gross, before tax, for the first year on the amount you entered, capped at each provider's limit. "
+foot:"Interest shown is gross, before tax, for the first year on the amount you entered, capped at each provider's limit. Terms under a year count only their own months, and promotional rates count until they end, then the standard rate. "
     + "Withholding on interest differs by country, so check your own rules. "
     + "Rates on instant-access accounts are variable and can change at any time; promotional rates run for a limited period. "
     + "A deposit guarantee protects your money if the bank fails, up to €100,000 per person per bank. "
@@ -152,7 +152,7 @@ schemePre:"Stelsel van ",schemeMid:". Wettelijke limiet ",perPerson:" per persoo
 less:"Minder details",seeTerms1:"Bekijk rentes voor andere looptijden (",seeTerms2:")",seeFull:"Bekijk alle details",
 empty1:"Niets op onze lijst staat open voor inwoners van ",empty2:". Wis een filter, of kijk op de sites van de aanbieders zelf: het aanbod verandert vaak.",
 footLinks:'<a href="/nl/articles/beste-spaarrekening">Lees de volledige analyse van deze rekeningen</a>, of reken de rente op een enkele inleg uit met de <a href="/nl/term-deposit-calculator">depositocalculator</a>.',
-foot:"De getoonde rente is bruto, vóór belasting, over het eerste jaar op het bedrag dat je invult, tot de limiet van elke aanbieder. "
+foot:"De getoonde rente is bruto, vóór belasting, over het eerste jaar op het bedrag dat je invult, tot de limiet van elke aanbieder. Bij looptijden korter dan een jaar tellen alleen die maanden mee. Actietarieven tellen tot de einddatum, daarna geldt de standaardrente. "
 + "Hoe rente wordt belast verschilt per land, dus kijk naar je eigen regels. "
 + "Rentes op direct opneembare rekeningen zijn variabel en kunnen op elk moment veranderen. Actietarieven lopen een beperkte periode. "
 + "Een depositogarantie beschermt je geld als de bank omvalt, tot €100.000 per persoon per bank. "
@@ -174,7 +174,7 @@ schemePre:"System gwarancji: ",schemeMid:". Ustawowy limit ",perPerson:" na osob
 less:"Mniej szczegółów",seeTerms1:"Zobacz oprocentowanie dla innych okresów (",seeTerms2:")",seeFull:"Zobacz pełne szczegóły",
 empty1:"Nic z naszej listy nie jest dostępne dla mieszkańców kraju: ",empty2:". Wyczyść filtr lub sprawdź strony samych dostawców: dostępność często się zmienia.",
 footLinks:'<a href="/articles/best-savings-accounts-europe">Przeczytaj pełną analizę tych kont</a> lub oblicz odsetki od pojedynczej wpłaty w <a href="/pl/term-deposit-calculator">kalkulatorze lokat</a>.',
-foot:"Pokazane oprocentowanie jest brutto, przed opodatkowaniem, za pierwszy rok od wpisanej kwoty, do limitu każdego dostawcy. "
+foot:"Pokazane oprocentowanie jest brutto, przed opodatkowaniem, za pierwszy rok od wpisanej kwoty, do limitu każdego dostawcy. Przy okresach krótszych niż rok liczymy tylko te miesiące. Stawki promocyjne liczymy do dnia ich zakończenia, a potem stawkę standardową. "
 + "Opodatkowanie odsetek różni się w zależności od kraju, więc sprawdź własne przepisy. "
 + "Oprocentowanie kont z dostępem natychmiastowym jest zmienne i może się zmienić w każdej chwili. Stawki promocyjne obowiązują przez ograniczony czas. "
 + "Gwarancja depozytów chroni Twoje pieniądze w razie upadłości banku, do 100 000 € na osobę i na bank. "
@@ -255,9 +255,26 @@ const months = m => {
   return m + " months";
 };
 
+/* Juros dos próximos 12 meses. Um prazo fixo mais curto conta só os seus meses. Uma taxa
+   promocional (promo.until, promo.then) conta até à data de fim e depois a taxa normal. */
+function period(a){
+  if (a.type === "fixed" && a.terms){
+    const k = Object.keys(a.terms).map(Number).sort((p,q)=>p-q), r = k.filter(m => a.terms[m] === a.rate);
+    return { first: Math.min(1, (r.length ? r : k).slice(-1)[0] / 12), then: null };
+  }
+  if (a.promo){
+    const days = (new Date(a.promo.until + "T00:00:00") - new Date()) / 864e5;
+    return { first: Math.max(0, Math.min(1, Math.ceil(days) / 365)), then: a.promo.then };
+  }
+  return { first: 1, then: null };
+}
 function interest(a){
-  const cap = a.max == null ? state.amount : Math.min(state.amount, a.max);
-  return cap * a.rate / 100;
+  const cap = a.max == null ? state.amount : Math.min(state.amount, a.max), p = period(a);
+  return cap / 100 * (a.rate * p.first + (p.then || 0) * (1 - p.first));
+}
+function interestNote(a){
+  const p = period(a);
+  return T.gross + (p.first < 1 && p.then == null ? ", " + months(Math.max(1, Math.round(p.first * 12))) : "");
 }
 function eligible(a){ return a.countries.includes(state.country); }
 
@@ -347,7 +364,7 @@ function card(a, i){
     + '<div class="sc-s">' + (a.type === "fixed" ? T.fixedTxt : T.variable) + "</div></div>"
     + '<div class="sc-kpi"><div class="sc-k">' + T.kTerm + '</div><div class="sc-v sc-sm">' + termLabel + '</div><div class="sc-s">&nbsp;</div></div>'
     + '<div class="sc-kpi"><div class="sc-k">' + T.kInt + '</div><div class="sc-v">' + eur2(interest(a)) + "</div>"
-    + '<div class="sc-s">' + T.gross + '</div></div>'
+    + '<div class="sc-s">' + interestNote(a) + '</div></div>'
     + '<div class="sc-kpi"><div class="sc-k">' + T.kMin + '</div><div class="sc-v sc-sm">' + minLabel + "</div>"
     + '<div class="sc-s">' + maxLabel + "</div></div>"
     + "</div>"
