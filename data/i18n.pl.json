@@ -15,7 +15,7 @@
    "t": "Od 10 € do 30 € w nagrodach powitalnych"
   },
   "n26-savings": {
-   "t": "Do 35 € bonusu powitalnego",
+   "t": "Brak bonusu dla nowych klientów. Osoba, która Cię zaprasza, dostaje od 5 € do 35 €",
    "a": "/pl/articles/n26-promo-code"
   },
   "lightyear-vaults": {
@@ -157,12 +157,68 @@
    "product": "Konto terminowe",
    "rate_note": "Oprocentowanie stałe przez cały okres",
    "paid": "Na koniec okresu",
-   "countries_source": "oficjalna strona, tylko Niemcy",
+   "countries_source": "oficjalna strona w każdym kraju",
    "protection_scheme": "Niemcy",
    "notes": [
-    "Wymaga istniejącego konta Broker lub Overnight. Do pięciu kont terminowych na użytkownika.",
-    "Scalable Capital nie publikuje informacji o dostępności poza Niemcami."
-   ]
+    "Wymaga istniejącego konta Broker lub Overnight. Do pięciu kont terminowych na użytkownika."
+   ],
+   "by_country": {
+    "AT": {
+     "product": "Konto terminowe, 4 miesiące z PRIME+",
+     "rate_note": "4,50% w skali roku na 4 miesiące, tylko z płatnym planem PRIME+. Dłuższe okresy są oprocentowane niżej. Sprawdzono 1 stycznia 2027",
+     "max_note": "Limit dla stawki 4,50%",
+     "notes": [
+      "Oprocentowanie jest stałe przez 4 miesiące, a nie przez cały rok.",
+      "Plan PRIME+ ma miesięczną opłatę, która zmniejsza Twój zysk.",
+      "Brak możliwości wcześniejszej wypłaty, z wyjątkiem szczególnych przypadków.",
+      "Środki trafiają do jednego lub kilku banków, a każdy jest objęty ochroną do 100 000 €."
+     ]
+    },
+    "FR": {
+     "product": "Konto terminowe, 4 miesiące z PRIME+",
+     "rate_note": "4,50% w skali roku na 4 miesiące, tylko z płatnym planem PRIME+. Dłuższe okresy są oprocentowane niżej. Sprawdzono 1 stycznia 2027",
+     "max_note": "Limit dla stawki 4,50%",
+     "notes": [
+      "Oprocentowanie jest stałe przez 4 miesiące, a nie przez cały rok.",
+      "Plan PRIME+ ma miesięczną opłatę, która zmniejsza Twój zysk.",
+      "Brak możliwości wcześniejszej wypłaty, z wyjątkiem szczególnych przypadków.",
+      "Środki trafiają do jednego lub kilku banków, a każdy jest objęty ochroną do 100 000 €."
+     ]
+    },
+    "IT": {
+     "product": "Konto terminowe, 4 miesiące z PRIME+",
+     "rate_note": "4,50% w skali roku na 4 miesiące, tylko z płatnym planem PRIME+. Dłuższe okresy są oprocentowane niżej. Sprawdzono 1 stycznia 2027",
+     "max_note": "Limit dla stawki 4,50%",
+     "notes": [
+      "Oprocentowanie jest stałe przez 4 miesiące, a nie przez cały rok.",
+      "Plan PRIME+ ma miesięczną opłatę, która zmniejsza Twój zysk.",
+      "Brak możliwości wcześniejszej wypłaty, z wyjątkiem szczególnych przypadków.",
+      "Środki trafiają do jednego lub kilku banków, a każdy jest objęty ochroną do 100 000 €."
+     ]
+    },
+    "NL": {
+     "product": "Konto terminowe, 4 miesiące z PRIME+",
+     "rate_note": "4,50% w skali roku na 4 miesiące, tylko z płatnym planem PRIME+. Dłuższe okresy są oprocentowane niżej. Sprawdzono 1 stycznia 2027",
+     "max_note": "Limit dla stawki 4,50%",
+     "notes": [
+      "Oprocentowanie jest stałe przez 4 miesiące, a nie przez cały rok.",
+      "Plan PRIME+ ma miesięczną opłatę, która zmniejsza Twój zysk.",
+      "Brak możliwości wcześniejszej wypłaty, z wyjątkiem szczególnych przypadków.",
+      "Środki trafiają do jednego lub kilku banków, a każdy jest objęty ochroną do 100 000 €."
+     ]
+    },
+    "ES": {
+     "product": "Konto terminowe, 4 miesiące z PRIME+",
+     "rate_note": "4,50% w skali roku na 4 miesiące, tylko z płatnym planem PRIME+. Dłuższe okresy są oprocentowane niżej. Sprawdzono 1 stycznia 2027",
+     "max_note": "Limit dla stawki 4,50%",
+     "notes": [
+      "Oprocentowanie jest stałe przez 4 miesiące, a nie przez cały rok.",
+      "Plan PRIME+ ma miesięczną opłatę, która zmniejsza Twój zysk.",
+      "Brak możliwości wcześniejszej wypłaty, z wyjątkiem szczególnych przypadków.",
+      "Środki trafiają do jednego lub kilku banków, a każdy jest objęty ochroną do 100 000 €."
+     ]
+    }
+   }
   },
   "bunq-savings": {
    "product": "Easy Savings",

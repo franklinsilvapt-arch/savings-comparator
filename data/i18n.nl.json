@@ -15,7 +15,7 @@
    "t": "€10 tot €30 aan welkomstbeloningen"
   },
   "n26-savings": {
-   "t": "Tot €35 welkomstbonus",
+   "t": "Geen bonus voor nieuwe klanten. Wie je uitnodigt, krijgt €5 tot €35",
    "a": "/nl/articles/n26-promo-code"
   },
   "lightyear-vaults": {
@@ -158,12 +158,68 @@
    "product": "Rekening met vaste looptijd",
    "rate_note": "Rente vastgezet voor de hele looptijd",
    "paid": "Op de einddatum",
-   "countries_source": "officiële pagina, alleen Duitsland",
+   "countries_source": "officiële site van elk land",
    "protection_scheme": "Duitsland",
    "notes": [
-    "Vereist een bestaande Broker- of Overnight-rekening. Maximaal vijf rekeningen met vaste looptijd per gebruiker.",
-    "Scalable Capital publiceert niet of dit buiten Duitsland beschikbaar is."
-   ]
+    "Vereist een bestaande Broker- of Overnight-rekening. Maximaal vijf rekeningen met vaste looptijd per gebruiker."
+   ],
+   "by_country": {
+    "AT": {
+     "product": "Rekening met vaste looptijd, 4 maanden met PRIME+",
+     "rate_note": "4,50% per jaar voor 4 maanden, alleen met het betaalde PRIME+-abonnement. Langere looptijden leveren minder op. Gecontroleerd op 1 januari 2027",
+     "max_note": "Limiet voor de rente van 4,50%",
+     "notes": [
+      "De rente staat vast voor de 4 maanden, niet voor een heel jaar.",
+      "Het PRIME+-abonnement kost een maandelijks bedrag, waardoor je minder overhoudt.",
+      "Tussentijds opnemen kan niet, behalve in uitzonderlijke gevallen.",
+      "Het geld wordt bij een of meer banken geplaatst, elk gedekt tot 100.000€."
+     ]
+    },
+    "FR": {
+     "product": "Rekening met vaste looptijd, 4 maanden met PRIME+",
+     "rate_note": "4,50% per jaar voor 4 maanden, alleen met het betaalde PRIME+-abonnement. Langere looptijden leveren minder op. Gecontroleerd op 1 januari 2027",
+     "max_note": "Limiet voor de rente van 4,50%",
+     "notes": [
+      "De rente staat vast voor de 4 maanden, niet voor een heel jaar.",
+      "Het PRIME+-abonnement kost een maandelijks bedrag, waardoor je minder overhoudt.",
+      "Tussentijds opnemen kan niet, behalve in uitzonderlijke gevallen.",
+      "Het geld wordt bij een of meer banken geplaatst, elk gedekt tot 100.000€."
+     ]
+    },
+    "IT": {
+     "product": "Rekening met vaste looptijd, 4 maanden met PRIME+",
+     "rate_note": "4,50% per jaar voor 4 maanden, alleen met het betaalde PRIME+-abonnement. Langere looptijden leveren minder op. Gecontroleerd op 1 januari 2027",
+     "max_note": "Limiet voor de rente van 4,50%",
+     "notes": [
+      "De rente staat vast voor de 4 maanden, niet voor een heel jaar.",
+      "Het PRIME+-abonnement kost een maandelijks bedrag, waardoor je minder overhoudt.",
+      "Tussentijds opnemen kan niet, behalve in uitzonderlijke gevallen.",
+      "Het geld wordt bij een of meer banken geplaatst, elk gedekt tot 100.000€."
+     ]
+    },
+    "NL": {
+     "product": "Rekening met vaste looptijd, 4 maanden met PRIME+",
+     "rate_note": "4,50% per jaar voor 4 maanden, alleen met het betaalde PRIME+-abonnement. Langere looptijden leveren minder op. Gecontroleerd op 1 januari 2027",
+     "max_note": "Limiet voor de rente van 4,50%",
+     "notes": [
+      "De rente staat vast voor de 4 maanden, niet voor een heel jaar.",
+      "Het PRIME+-abonnement kost een maandelijks bedrag, waardoor je minder overhoudt.",
+      "Tussentijds opnemen kan niet, behalve in uitzonderlijke gevallen.",
+      "Het geld wordt bij een of meer banken geplaatst, elk gedekt tot 100.000€."
+     ]
+    },
+    "ES": {
+     "product": "Rekening met vaste looptijd, 4 maanden met PRIME+",
+     "rate_note": "4,50% per jaar voor 4 maanden, alleen met het betaalde PRIME+-abonnement. Langere looptijden leveren minder op. Gecontroleerd op 1 januari 2027",
+     "max_note": "Limiet voor de rente van 4,50%",
+     "notes": [
+      "De rente staat vast voor de 4 maanden, niet voor een heel jaar.",
+      "Het PRIME+-abonnement kost een maandelijks bedrag, waardoor je minder overhoudt.",
+      "Tussentijds opnemen kan niet, behalve in uitzonderlijke gevallen.",
+      "Het geld wordt bij een of meer banken geplaatst, elk gedekt tot 100.000€."
+     ]
+    }
+   }
   },
   "bunq-savings": {
    "product": "Easy Savings",
