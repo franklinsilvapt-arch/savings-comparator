@@ -110,7 +110,7 @@ const OFFER = {
 "trading212-eu":{t:"Free fractional share worth up to €100",c:"IITW",a:"/articles/trading-212-promo-code"},
 "trading212-cy":{t:"Free fractional share worth up to €100",c:"IITW",a:"/articles/trading-212-promo-code"},
 "revolut-savings":{t:"€10 to €30 in welcome rewards",a:"/articles/revolut-welcome-promo-bonus"},
-"n26-savings":{t:"Up to €35 welcome bonus",c:"pedrohea74771c",a:"/articles/n26-promo-code"},
+"n26-savings":{t:"No bonus for new customers. The person who invites you earns €5 to €35",c:"pedrohea74771c",a:"/articles/n26-promo-code"},
 "lightyear-vaults":{t:"Free fractional share worth up to €100",c:"INVESTINGINTHEWEB",a:"/articles/lightyear-promo-code"}};
 
 const STR = {

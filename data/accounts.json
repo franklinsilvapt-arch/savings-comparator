@@ -351,16 +351,107 @@
       "protection_scheme": "Germany",
       "protection_amount": 100000,
       "countries": [
-        "DE"
+        "DE",
+        "AT",
+        "FR",
+        "IT",
+        "NL",
+        "ES"
       ],
-      "countries_source": "official page, Germany only",
+      "countries_source": "official site of each country",
       "paid": "At maturity",
       "url": "https://de.scalable.capital/festgeld",
       "source_url": "https://de.scalable.capital/festgeld",
       "notes": [
-        "Requires an existing Broker or Overnight account. Up to five fixed-term accounts per user.",
-        "Availability outside Germany is not published by Scalable Capital."
-      ]
+        "Requires an existing Broker or Overnight account. Up to five fixed-term accounts per user."
+      ],
+      "by_country": {
+        "AT": {
+          "product": "Fixed-term account, 4 months with PRIME+",
+          "rate": 4.5,
+          "terms": {
+            "4": 4.5
+          },
+          "rate_note": "4.50% a year for 4 months, only with the paid PRIME+ plan. Longer terms pay less. Checked on 1 January 2027",
+          "max": 100000,
+          "max_note": "Limit for the 4.50% rate",
+          "source_url": "https://at.scalable.capital/en/overnight",
+          "notes": [
+            "The rate is fixed for the 4 months, not for a full year.",
+            "The PRIME+ plan has a monthly fee, which reduces what you earn.",
+            "No early withdrawal, except in exceptional cases.",
+            "The money is placed with one or more banks, each covered up to 100,000€."
+          ]
+        },
+        "FR": {
+          "product": "Fixed-term account, 4 months with PRIME+",
+          "rate": 4.5,
+          "terms": {
+            "4": 4.5
+          },
+          "rate_note": "4.50% a year for 4 months, only with the paid PRIME+ plan. Longer terms pay less. Checked on 1 January 2027",
+          "max": 100000,
+          "max_note": "Limit for the 4.50% rate",
+          "source_url": "https://fr.scalable.capital/en/overnight",
+          "notes": [
+            "The rate is fixed for the 4 months, not for a full year.",
+            "The PRIME+ plan has a monthly fee, which reduces what you earn.",
+            "No early withdrawal, except in exceptional cases.",
+            "The money is placed with one or more banks, each covered up to 100,000€."
+          ]
+        },
+        "IT": {
+          "product": "Fixed-term account, 4 months with PRIME+",
+          "rate": 4.5,
+          "terms": {
+            "4": 4.5
+          },
+          "rate_note": "4.50% a year for 4 months, only with the paid PRIME+ plan. Longer terms pay less. Checked on 1 January 2027",
+          "max": 100000,
+          "max_note": "Limit for the 4.50% rate",
+          "source_url": "https://it.scalable.capital/en/overnight",
+          "notes": [
+            "The rate is fixed for the 4 months, not for a full year.",
+            "The PRIME+ plan has a monthly fee, which reduces what you earn.",
+            "No early withdrawal, except in exceptional cases.",
+            "The money is placed with one or more banks, each covered up to 100,000€."
+          ]
+        },
+        "NL": {
+          "product": "Fixed-term account, 4 months with PRIME+",
+          "rate": 4.5,
+          "terms": {
+            "4": 4.5
+          },
+          "rate_note": "4.50% a year for 4 months, only with the paid PRIME+ plan. Longer terms pay less. Checked on 1 January 2027",
+          "max": 100000,
+          "max_note": "Limit for the 4.50% rate",
+          "source_url": "https://nl.scalable.capital/en/overnight",
+          "notes": [
+            "The rate is fixed for the 4 months, not for a full year.",
+            "The PRIME+ plan has a monthly fee, which reduces what you earn.",
+            "No early withdrawal, except in exceptional cases.",
+            "The money is placed with one or more banks, each covered up to 100,000€."
+          ]
+        },
+        "ES": {
+          "product": "Fixed-term account, 4 months with PRIME+",
+          "rate": 4.5,
+          "terms": {
+            "4": 4.5
+          },
+          "rate_note": "4.50% a year for 4 months, only with the paid PRIME+ plan. Longer terms pay less. Checked on 1 January 2027",
+          "max": 100000,
+          "max_note": "Limit for the 4.50% rate",
+          "source_url": "https://es.scalable.capital/en/overnight",
+          "notes": [
+            "The rate is fixed for the 4 months, not for a full year.",
+            "The PRIME+ plan has a monthly fee, which reduces what you earn.",
+            "No early withdrawal, except in exceptional cases.",
+            "The money is placed with one or more banks, each covered up to 100,000€."
+          ]
+        }
+      }
     },
     {
       "id": "bunq-savings",
