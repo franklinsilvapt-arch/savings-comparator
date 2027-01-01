@@ -83,3 +83,10 @@ A coluna "Interest, 1st year" multiplica a taxa por um ano inteiro, mesmo em pra
 - Promoções contam até à data de fim e depois a taxa normal, no campo novo `promo {until, then}`. Está na Trade Republic (menos França) e na Scalable da Alemanha.
 - Trade Republic na Polónia: falta a taxa normal em złoty, por isso conta só os meses da promoção.
 - Quando uma promoção mudar de data ou de taxa, atualizar também o campo `promo`.
+
+
+---
+
+# Quinta passagem
+
+`apply-auto-4.py`: [dry run](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/53133674530) e [aplicação](https://github.com/franklinsilvapt-arch/savings-comparator/actions/runs/53133724101), ambos com success. Sai a caixa da N26, por decisão do Franklin. O link de afiliado no botão fica.
