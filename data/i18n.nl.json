@@ -139,14 +139,20 @@
   },
   "scalable-instant": {
    "product": "Rente op je saldo",
-   "rate_note": "2,60% tot en met 31 december 2026 en 2,85% vanaf 1 januari 2027, geen plafond op het saldo. Op de Duitse site krijgen nieuwe klanten vanaf 15 december 2026 6% over maximaal 10.000€ van 1 januari tot 1 maart 2027. Variabel",
+   "rate_note": "2,85% sinds 1 januari 2027, geen plafond op het saldo. Gecontroleerd op 1 januari 2027. Variabel",
    "paid": "Maandelijks bijgeschreven",
    "countries_source": "officiële lijst",
    "protection_scheme": "Duitsland",
    "notes": [
     "Met PRIME+ wordt het geld over maximaal vijf banken verdeeld, waardoor de dekking kan oplopen tot 5 x 100.000€.",
     "Zonder PRIME+ kan een deel van het saldo in geldmarktfondsen staan in plaats van op bankdeposito's, en dat deel heeft geen depositogarantie."
-   ]
+   ],
+   "by_country": {
+    "DE": {
+     "rate_note": "6,00% voor nieuwe klanten sinds 15 december 2026, tot 10.000€, van 1 januari tot 1 maart 2027. Bestaande klanten, saldo boven het plafond en iedereen na die datum krijgen 2,85%. Gecontroleerd op 1 januari 2027. Variabel",
+     "max_note": "6,00% geldt tot 10.000€. Daarboven krijg je 2,85%, zonder plafond"
+    }
+   }
   },
   "scalable-fixed": {
    "product": "Rekening met vaste looptijd",
@@ -246,13 +252,21 @@
   },
   "lightyear-vaults": {
    "product": "Savings Vaults",
-   "rate_note": "APY, volgt de daggeldrente van de ECB, stand op 21 december 2026. Variabel",
+   "rate_note": "APY, volgt de daggeldrente van de ECB, stand op 1 januari 2027. Variabel",
    "paid": "Dagelijks opgebouwd",
    "countries_source": "officiële lijst, zonder België waar de fondsen niet worden aangeboden",
    "protection_scheme": "Estland, beleggersbescherming",
    "notes": [
     "Dit is een geldmarktfonds van BlackRock, geen deposito. Je loopt risico op verlies en er is geen depositogarantie."
-   ]
+   ],
+   "by_country": {
+    "PT": {
+     "rate_note": "APY, volgt de daggeldrente van de ECB, stand op 1 januari 2027. Variabel",
+     "notes": [
+      "Dit is een geldmarktfonds van J.P. Morgan, geen deposito. Je loopt risico op verlies en er is geen depositogarantie."
+     ]
+    }
+   }
   },
   "wise-interest": {
    "product": "Interest",
@@ -267,7 +281,7 @@
   },
   "ibkr-cash": {
    "product": "Rente op je saldo (IBKR Pro)",
-   "rate_note": "Benchmark min 0,5%, stand op 21 december 2026. Variabel",
+   "rate_note": "Benchmark min 0,5%, stand op 1 januari 2027. Variabel",
    "min_note": "Geen rente over de eerste 10.000€",
    "paid": "Dagelijks opgebouwd, maandelijks uitbetaald",
    "countries_source": "officiële lijst van beschikbare landen",
@@ -278,7 +292,7 @@
    ],
    "by_country": {
     "PL": {
-     "rate_note": "Benchmark min 0,5%, stand op 21 december 2026. Variabel. Op zloty betaalt IBKR niets over de eerste 400.000 PLN en 1,853% daarboven"
+     "rate_note": "Benchmark min 0,5%, stand op 1 januari 2027. Variabel. Op zloty betaalt IBKR niets over de eerste 400.000 PLN en 1,724% daarboven"
     }
    }
   },
@@ -295,7 +309,7 @@
   },
   "bluor-fixed": {
    "product": "Termijndeposito",
-   "rate_note": "Rente vast voor de looptijd. 4,25% is het kerstdeposito van 12 maanden, zonder gepubliceerde einddatum. Gecontroleerd op 16 december 2026",
+   "rate_note": "Rente vast voor de looptijd. 4,25% is het kerstdeposito van 12 maanden, zonder gepubliceerde einddatum. Gecontroleerd op 1 januari 2027",
    "paid": "Op de einddatum",
    "countries_source": "regel: de bank accepteert inwoners van de EU, de EER, het VK en Zwitserland",
    "protection_scheme": "Letland",
@@ -306,7 +320,7 @@
   },
   "raisin": {
    "product": "Depositomarktplaats",
-   "rate_note": "Hoogste rente op het Duitse platform, bij 120 maanden. Verschilt per markt en per partnerbank",
+   "rate_note": "Hoogste rente op het Duitse platform, bij 60 en 120 maanden. Verschilt per markt en per partnerbank",
    "paid": "Hangt af van de partnerbank",
    "countries_source": "officiële landenkiezer, alleen EU-markten",
    "protection_scheme": "de partnerbank",
